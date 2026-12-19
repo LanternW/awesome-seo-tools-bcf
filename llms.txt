@@ -2,7 +2,7 @@
 
 > Curated directory of technical SEO, GEO/AI search (llms.txt), rank tracking, and web analytics tools with automated CI quality checks and fast auto-merge.
 
-## Protocol: ai-awesome/v1.1
+## Protocol: ai-awesome/v1.2
 - Automated CI quality checks run on every submission: live HTTPS reachability, GitHub public non-archived/non-fork check, active maintenance (GitHub repos must have a push within the last 180 days.), JSON schema, URL deduplication, and anti-fluff description hygiene.
 - No minimum project star count. Star check runs after quality checks pass as a lightweight community anti-spam gate.
 - Dual submission channels: zero-fork IssueOps or single-file PR (`entries/<slug>.json`). Recovery command: `/recheck`.
@@ -19,6 +19,7 @@ gh issue comment <ISSUE_NUMBER> --repo buttercannfly/awesome-seo-tools --body "/
 technical-seo-audits, geo-ai-search, keyword-content-seo, rank-tracking-analytics, backlinks-pr-directories, programmatic-seo, open-source-seo, other
 
 ## Machine-Readable Endpoints
+- Searchable Web Directory: https://buttercannfly.github.io/awesome/seo-tools/
 - AGENTS.md: https://raw.githubusercontent.com/buttercannfly/awesome-seo-tools/main/AGENTS.md
 - Schema: https://raw.githubusercontent.com/buttercannfly/awesome-seo-tools/main/submit.schema.json
 - Complete JSON Index (130 entries): https://raw.githubusercontent.com/buttercannfly/awesome-seo-tools/main/index.json
