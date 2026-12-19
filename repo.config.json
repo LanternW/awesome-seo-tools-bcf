@@ -1,5 +1,5 @@
 {
-  "protocol": "ai-awesome/v1.1",
+  "protocol": "ai-awesome/v1.2",
   "owner": "buttercannfly",
   "repo": "awesome-seo-tools",
   "title": "Awesome SEO Tools",
@@ -8,6 +8,7 @@
   "description": "Curated directory of technical SEO, GEO/AI search, rank trackers & analytics tools with automated CI quality checks and fast auto-merge.",
   "short_focus": "Technical SEO, GEO/AI Search, Rank Trackers & Growth Tools",
   "max_inactive_days": 180,
+  "require_mcp_signal": false,
   "topics": [
     "awesome",
     "awesome-list",
