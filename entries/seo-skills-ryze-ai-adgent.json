@@ -1,0 +1,15 @@
+{
+  "name": "Seo Skills",
+  "url": "https://github.com/Ryze-AI-Adgent/seo-skills",
+  "description": "Claude skills for Google Search Console audits, traffic drops, indexing, and keyword research, with optional Ryze AI access.",
+  "category": "technical-seo-audits",
+  "github": "https://github.com/Ryze-AI-Adgent/seo-skills",
+  "license": "MIT",
+  "stars": 282,
+  "language": "Python",
+  "pushed_at": "2026-12-03",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

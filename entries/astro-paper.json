@@ -1,0 +1,21 @@
+{
+  "name": "Astro Paper",
+  "url": "https://github.com/satnaing/astro-paper",
+  "description": "A minimal, accessible and SEO-friendly Astro blog theme.",
+  "category": "keyword-content-seo",
+  "tags": [
+    "a11y",
+    "accessibility",
+    "astro",
+    "astro-theme"
+  ],
+  "github": "https://github.com/satnaing/astro-paper",
+  "license": "MIT",
+  "stars": 5256,
+  "language": "Astro",
+  "pushed_at": "2026-12-18",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

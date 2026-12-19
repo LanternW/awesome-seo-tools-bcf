@@ -1,0 +1,21 @@
+{
+  "name": "slickstack",
+  "url": "https://github.com/littlebizzy/slickstack",
+  "description": "Lightning-fast WordPress on Nginx",
+  "category": "open-source-seo",
+  "tags": [
+    "bash",
+    "certbot",
+    "cloudflare",
+    "devops"
+  ],
+  "github": "https://github.com/littlebizzy/slickstack",
+  "license": "GPL-3.0",
+  "stars": 702,
+  "language": "Shell",
+  "pushed_at": "2026-12-05",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

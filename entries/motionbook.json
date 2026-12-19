@@ -1,0 +1,21 @@
+{
+  "name": "MotionBook",
+  "url": "https://github.com/younatics/MotionBook",
+  "description": "103 open-source iOS motion, transition and UI libraries, catalogued for people and agents (catalog.json + llms.txt); 59 run live in the MotionBook app",
+  "category": "geo-ai-search",
+  "tags": [
+    "animation",
+    "catalog",
+    "ios-animation",
+    "llms-txt"
+  ],
+  "github": "https://github.com/younatics/MotionBook",
+  "license": "MIT",
+  "stars": 1476,
+  "language": "Python",
+  "pushed_at": "2026-12-14",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

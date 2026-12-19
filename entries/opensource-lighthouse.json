@@ -1,0 +1,19 @@
+{
+  "name": "Opensource Lighthouse",
+  "url": "https://github.com/LeslieLeung/opensource-lighthouse",
+  "description": "汇总统计各「大厂」的开源团队和项目。",
+  "category": "technical-seo-audits",
+  "tags": [
+    "github",
+    "open-source",
+    "statistics"
+  ],
+  "github": "https://github.com/LeslieLeung/opensource-lighthouse",
+  "stars": 823,
+  "language": "Python",
+  "pushed_at": "2026-12-18",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

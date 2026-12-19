@@ -1,0 +1,15 @@
+{
+  "name": "Geo Seo Claude",
+  "url": "https://github.com/zubair-trabzada/geo-seo-claude",
+  "description": "GEO-first SEO skill for Claude Code. Comprehensive AI search optimization for any website — citability scoring, AI crawler analysis, brand authority, schema markup, platform-specific optimization, and PDF reports. If...",
+  "category": "geo-ai-search",
+  "github": "https://github.com/zubair-trabzada/geo-seo-claude",
+  "license": "MIT",
+  "stars": 12387,
+  "language": "Python",
+  "pushed_at": "2026-12-19",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

@@ -1,0 +1,21 @@
+{
+  "name": "lighthouse",
+  "url": "https://github.com/nuwave/lighthouse",
+  "description": "A framework for serving GraphQL from Laravel",
+  "category": "technical-seo-audits",
+  "tags": [
+    "graphql",
+    "laravel",
+    "laravel-graphql",
+    "lighthouse-php"
+  ],
+  "github": "https://github.com/nuwave/lighthouse",
+  "license": "MIT",
+  "stars": 3489,
+  "language": "PHP",
+  "pushed_at": "2026-12-18",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

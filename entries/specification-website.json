@@ -1,0 +1,20 @@
+{
+  "name": "specification.website",
+  "url": "https://github.com/jdevalk/specification.website",
+  "description": "Website specification — HTML, accessibility, security, SEO, agent-readiness. Platform-agnostic, sourced, MIT.",
+  "category": "open-source-seo",
+  "tags": [
+    "accessibility",
+    "agent-readiness",
+    "astro",
+    "cloudflare-pages"
+  ],
+  "github": "https://github.com/jdevalk/specification.website",
+  "stars": 930,
+  "language": "TypeScript",
+  "pushed_at": "2026-12-18",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

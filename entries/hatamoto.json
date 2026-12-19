@@ -1,0 +1,21 @@
+{
+  "name": "hatamoto",
+  "url": "https://github.com/Zen-Labs-Corp/hatamoto",
+  "description": "Hatamoto: a fast, secure, self-hosted CMS in Go, with signed WebAssembly plugins and auto-updates and built in AI analytics",
+  "category": "geo-ai-search",
+  "tags": [
+    "aeo",
+    "api",
+    "cms",
+    "extism"
+  ],
+  "github": "https://github.com/Zen-Labs-Corp/hatamoto",
+  "license": "Apache-2.0",
+  "stars": 2111,
+  "language": "Go",
+  "pushed_at": "2026-12-19",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

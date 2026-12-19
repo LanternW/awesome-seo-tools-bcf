@@ -1,0 +1,20 @@
+{
+  "name": "Wordpress Seo",
+  "url": "https://github.com/Yoast/wordpress-seo",
+  "description": "Yoast SEO for WordPress",
+  "category": "technical-seo-audits",
+  "tags": [
+    "breadcrumbs",
+    "metadata",
+    "opengraph",
+    "php"
+  ],
+  "github": "https://github.com/Yoast/wordpress-seo",
+  "stars": 2030,
+  "language": "JavaScript",
+  "pushed_at": "2026-12-18",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

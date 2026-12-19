@@ -1,0 +1,15 @@
+{
+  "name": "Seoul World Model",
+  "url": "https://github.com/naver-ai/seoul-world-model",
+  "description": "Seoul World Model: Grounding World Simulation Models in a Real-World Metropolis",
+  "category": "other",
+  "github": "https://github.com/naver-ai/seoul-world-model",
+  "license": "Apache-2.0",
+  "stars": 792,
+  "language": "Python",
+  "pushed_at": "2026-11-27",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

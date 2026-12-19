@@ -1,0 +1,21 @@
+{
+  "name": "Boring Marketing Skills",
+  "url": "https://github.com/boringmarketer/boring-marketing-skills",
+  "description": "32 free marketing skills for your AI agent: research, positioning, copy, pages, SEO, AI search, ads, email and content, plus a deep local-business pack. MIT.",
+  "category": "geo-ai-search",
+  "tags": [
+    "agent-skills",
+    "ai-agents",
+    "claude-code",
+    "codex"
+  ],
+  "github": "https://github.com/boringmarketer/boring-marketing-skills",
+  "license": "MIT",
+  "stars": 1097,
+  "language": "Python",
+  "pushed_at": "2026-11-17",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

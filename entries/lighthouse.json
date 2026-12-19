@@ -1,0 +1,20 @@
+{
+  "name": "lighthouse",
+  "url": "https://github.com/sigp/lighthouse",
+  "description": "Ethereum consensus client in Rust",
+  "category": "technical-seo-audits",
+  "tags": [
+    "eth2",
+    "ethereum",
+    "proof-of-stake"
+  ],
+  "github": "https://github.com/sigp/lighthouse",
+  "license": "Apache-2.0",
+  "stars": 3504,
+  "language": "Rust",
+  "pushed_at": "2026-12-19",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

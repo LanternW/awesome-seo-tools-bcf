@@ -1,0 +1,21 @@
+{
+  "name": "Broken Link Checker",
+  "url": "https://github.com/stevenvachon/broken-link-checker",
+  "description": "Find broken links, missing images, etc within your HTML.",
+  "category": "technical-seo-audits",
+  "tags": [
+    "html5",
+    "http",
+    "link-checker",
+    "links"
+  ],
+  "github": "https://github.com/stevenvachon/broken-link-checker",
+  "license": "MIT",
+  "stars": 2080,
+  "language": "JavaScript",
+  "pushed_at": "2026-09-07",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

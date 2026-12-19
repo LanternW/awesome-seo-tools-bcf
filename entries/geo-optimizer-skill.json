@@ -1,0 +1,21 @@
+{
+  "name": "Geo Optimizer Skill",
+  "url": "https://github.com/Auriti-Labs/geo-optimizer-skill",
+  "description": "Open-source GEO engine by Auriti Labs, behind GeoReady (geoready.dev): audits how ready a site is for AI answer engines (crawler access, structured data, content, discovery) and samples citations. CLI, Python, MCP.",
+  "category": "geo-ai-search",
+  "tags": [
+    "aeo",
+    "ai-search-optimization",
+    "ai-seo",
+    "ai-visibility"
+  ],
+  "github": "https://github.com/Auriti-Labs/geo-optimizer-skill",
+  "license": "MIT",
+  "stars": 1520,
+  "language": "Python",
+  "pushed_at": "2026-12-18",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

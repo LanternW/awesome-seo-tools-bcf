@@ -1,0 +1,21 @@
+{
+  "name": "Claude Blog",
+  "url": "https://github.com/AgriciDaniel/claude-blog",
+  "description": "Free, open source blog writer for Claude Code. Researches current sources, writes answer-first posts for Google and AI answers, has an independent reviewer score each one out of 100 and ships only after five delivery...",
+  "category": "geo-ai-search",
+  "tags": [
+    "agent-skills",
+    "ai",
+    "ai-citations",
+    "ai-content"
+  ],
+  "github": "https://github.com/AgriciDaniel/claude-blog",
+  "license": "MIT",
+  "stars": 3152,
+  "language": "Python",
+  "pushed_at": "2026-12-15",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

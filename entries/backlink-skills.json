@@ -1,0 +1,21 @@
+{
+  "name": "Backlink Skills",
+  "url": "https://github.com/flaqai/backlink_skills",
+  "description": "Awesome skills for submitting url to free websites. Get more backlinks for your website to get more traffic.",
+  "category": "rank-tracking-analytics",
+  "tags": [
+    "backlinks",
+    "codex",
+    "codex-skill",
+    "free-backlinks"
+  ],
+  "github": "https://github.com/flaqai/backlink_skills",
+  "license": "MIT",
+  "stars": 961,
+  "language": "Python",
+  "pushed_at": "2026-12-16",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

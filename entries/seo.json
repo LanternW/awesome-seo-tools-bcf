@@ -1,0 +1,21 @@
+{
+  "name": "seo",
+  "url": "https://github.com/iannuttall/seo",
+  "description": "SEO for agent-native teams. Your agent gets your real Search Console, Google Analytics, Bing and crawl data through an MCP server and CLI, so it stops guessing.",
+  "category": "rank-tracking-analytics",
+  "tags": [
+    "ai-agents",
+    "cli",
+    "gemini-cli-extension",
+    "google-analytics"
+  ],
+  "github": "https://github.com/iannuttall/seo",
+  "license": "Apache-2.0",
+  "stars": 691,
+  "language": "TypeScript",
+  "pushed_at": "2026-12-19",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

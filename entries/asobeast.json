@@ -1,0 +1,21 @@
+{
+  "name": "asobeast",
+  "url": "https://github.com/AsoBeast/asobeast",
+  "description": "Open-source ASO tool and keyword rank tracker for the App Store and Google Play. Try asobeast.com free for 7 days or self-host with Docker (AGPL-3.0). Built-in MCP server.",
+  "category": "keyword-content-seo",
+  "tags": [
+    "android",
+    "app-marketing",
+    "app-store",
+    "app-store-optimization"
+  ],
+  "github": "https://github.com/AsoBeast/asobeast",
+  "license": "AGPL-3.0",
+  "stars": 274,
+  "language": "TypeScript",
+  "pushed_at": "2026-12-19",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "seomachine",
+  "url": "https://github.com/TheCraigHewitt/seomachine",
+  "description": "A specialized Claude Code workspace for creating long-form, SEO-optimized blog content for any business. This system helps you research, write, analyze, and optimize content that ranks well and serves your target...",
+  "category": "keyword-content-seo",
+  "github": "https://github.com/TheCraigHewitt/seomachine",
+  "license": "MIT",
+  "stars": 7689,
+  "language": "Python",
+  "pushed_at": "2026-10-23",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

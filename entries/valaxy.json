@@ -1,0 +1,21 @@
+{
+  "name": "valaxy",
+  "url": "https://github.com/YunYouJun/valaxy",
+  "description": "为表达而生的静态博客框架 · A static blog framework for your voice. Vue 3 + Vite, AI-ready (Skills / MCP / llms.txt)",
+  "category": "geo-ai-search",
+  "tags": [
+    "agent-skills",
+    "blog",
+    "blog-framework",
+    "hexo-alternative"
+  ],
+  "github": "https://github.com/YunYouJun/valaxy",
+  "license": "MIT",
+  "stars": 1133,
+  "language": "TypeScript",
+  "pushed_at": "2026-12-19",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

@@ -1,0 +1,21 @@
+{
+  "name": "Google Trends For Agent",
+  "url": "https://github.com/meka-im/google-trends-for-agent",
+  "description": "Open-source (MIT) pytrends alternative for AI agents, CLI & MCP — calibrated daily search volume via 59 Google Ads anchors",
+  "category": "open-source-seo",
+  "tags": [
+    "ai-agents",
+    "apify",
+    "cli",
+    "deepseek-harness"
+  ],
+  "github": "https://github.com/meka-im/google-trends-for-agent",
+  "license": "MIT",
+  "stars": 696,
+  "language": "TypeScript",
+  "pushed_at": "2026-12-17",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

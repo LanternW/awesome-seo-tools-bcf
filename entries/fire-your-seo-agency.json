@@ -1,0 +1,21 @@
+{
+  "name": "Fire Your Seo Agency",
+  "url": "https://github.com/leopard627/fire-your-seo-agency",
+  "description": "Fire your SEO·GEO agency A Claude Code skill that audits and optimizes SEO·AEO·GEO·LLMO·NEO(Naver) by itself — 월 50~350만 원짜리 'AI 검색 최적화' 대행, AI 에이전트가 대체합니다",
+  "category": "geo-ai-search",
+  "tags": [
+    "aeo",
+    "ai-agents",
+    "ai-search",
+    "bird"
+  ],
+  "github": "https://github.com/leopard627/fire-your-seo-agency",
+  "license": "MIT",
+  "stars": 1044,
+  "language": "Python",
+  "pushed_at": "2026-12-15",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

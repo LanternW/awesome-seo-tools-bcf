@@ -1,0 +1,21 @@
+{
+  "name": "larecipe",
+  "url": "https://github.com/saleem-hadad/larecipe",
+  "description": "️ LaRecipe lives inside your Laravel app. Your coding agents write the docs and update them with every change. People get a fast, beautiful site; agents get Markdown, llms.txt and MCP.",
+  "category": "geo-ai-search",
+  "tags": [
+    "api-docs",
+    "docs",
+    "documentation",
+    "laravel"
+  ],
+  "github": "https://github.com/saleem-hadad/larecipe",
+  "license": "MIT",
+  "stars": 2530,
+  "language": "PHP",
+  "pushed_at": "2026-12-17",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

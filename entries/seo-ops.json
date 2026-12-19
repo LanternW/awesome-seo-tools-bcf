@@ -1,0 +1,20 @@
+{
+  "name": "Seo Ops",
+  "url": "https://github.com/tigerless-labs/seo-ops",
+  "description": "SEO foundation checks as an Agent Skill: give it a URL, get a crawler's-eye pass/fail report with evidence. 26 structural checks, zero LLM, deterministic.",
+  "category": "geo-ai-search",
+  "tags": [
+    "agent-skills",
+    "claude-code",
+    "codex",
+    "geo"
+  ],
+  "github": "https://github.com/tigerless-labs/seo-ops",
+  "stars": 992,
+  "language": "Python",
+  "pushed_at": "2026-12-16",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

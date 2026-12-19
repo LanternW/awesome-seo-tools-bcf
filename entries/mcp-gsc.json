@@ -1,0 +1,21 @@
+{
+  "name": "Mcp Gsc",
+  "url": "https://github.com/AminForou/mcp-gsc",
+  "description": "Google Search Console Insights with Claude AI for SEOs",
+  "category": "geo-ai-search",
+  "tags": [
+    "chatgpt-plugin",
+    "chatgpt-seo",
+    "claude",
+    "claude-code"
+  ],
+  "github": "https://github.com/AminForou/mcp-gsc",
+  "license": "MIT",
+  "stars": 2438,
+  "language": "Python",
+  "pushed_at": "2026-12-09",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

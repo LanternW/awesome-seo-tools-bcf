@@ -1,0 +1,21 @@
+{
+  "name": "KnpPaginatorBundle",
+  "url": "https://github.com/KnpLabs/KnpPaginatorBundle",
+  "description": "SEO friendly Symfony paginator to sort and paginate",
+  "category": "other",
+  "tags": [
+    "paginator",
+    "php",
+    "seo",
+    "symfony"
+  ],
+  "github": "https://github.com/KnpLabs/KnpPaginatorBundle",
+  "license": "MIT",
+  "stars": 1824,
+  "language": "PHP",
+  "pushed_at": "2026-12-16",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

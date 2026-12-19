@@ -1,0 +1,21 @@
+{
+  "name": "Statamic Peak",
+  "url": "https://github.com/studio1902/statamic-peak",
+  "description": "Statamic Peak is an opinionated starter kit for all your Statamic sites.",
+  "category": "other",
+  "tags": [
+    "alpinejs",
+    "antlers",
+    "cookie-consent",
+    "favicons"
+  ],
+  "github": "https://github.com/studio1902/statamic-peak",
+  "license": "GPL-3.0",
+  "stars": 700,
+  "language": "PHP",
+  "pushed_at": "2026-12-04",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

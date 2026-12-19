@@ -1,0 +1,15 @@
+{
+  "name": "Laravel Seo",
+  "url": "https://github.com/ralphjsmit/laravel-seo",
+  "description": "A package to handle the SEO in any Laravel application, big or small.",
+  "category": "other",
+  "github": "https://github.com/ralphjsmit/laravel-seo",
+  "license": "MIT",
+  "stars": 873,
+  "language": "PHP",
+  "pushed_at": "2026-10-05",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

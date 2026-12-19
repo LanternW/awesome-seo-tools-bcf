@@ -1,0 +1,21 @@
+{
+  "name": "quien",
+  "url": "https://github.com/retlehs/quien",
+  "description": "A better whois and domain intelligence toolkit",
+  "category": "technical-seo-audits",
+  "tags": [
+    "asn",
+    "bgp",
+    "bimi",
+    "cli"
+  ],
+  "github": "https://github.com/retlehs/quien",
+  "license": "MIT",
+  "stars": 1320,
+  "language": "Go",
+  "pushed_at": "2026-12-16",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

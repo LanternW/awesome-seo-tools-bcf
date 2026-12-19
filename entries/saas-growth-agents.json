@@ -1,0 +1,21 @@
+{
+  "name": "Saas Growth Agents",
+  "url": "https://github.com/Pluviobyte/saas-growth-agents",
+  "description": "Hand your SaaS growth chores to an agent: new-term radar, keyword-to-site discovery, competitor backlinks, directory submissions, plus a social analysis pack with a Douyin comments skill. Works with Grok Bot, Muse,...",
+  "category": "keyword-content-seo",
+  "tags": [
+    "agent-skill",
+    "agent-skills",
+    "agents",
+    "ai-agents"
+  ],
+  "github": "https://github.com/Pluviobyte/saas-growth-agents",
+  "license": "MIT",
+  "stars": 590,
+  "language": "Python",
+  "pushed_at": "2026-11-10",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

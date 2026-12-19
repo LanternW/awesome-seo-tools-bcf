@@ -1,0 +1,21 @@
+{
+  "name": "beacon",
+  "url": "https://github.com/BeaconCMS/beacon",
+  "description": "Open-source Content Management System (CMS) built with Phoenix LiveView. Faster render times to boost SEO performance, even for the most content-heavy pages.",
+  "category": "technical-seo-audits",
+  "tags": [
+    "cms",
+    "elixir",
+    "elixir-lang",
+    "phoenix"
+  ],
+  "github": "https://github.com/BeaconCMS/beacon",
+  "license": "MIT",
+  "stars": 1267,
+  "language": "Elixir",
+  "pushed_at": "2026-09-28",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

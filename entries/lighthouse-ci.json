@@ -1,0 +1,19 @@
+{
+  "name": "Lighthouse Ci",
+  "url": "https://github.com/GoogleChrome/lighthouse-ci",
+  "description": "Automate running Lighthouse for every commit, viewing the changes, and preventing regressions",
+  "category": "technical-seo-audits",
+  "tags": [
+    "lighthouse",
+    "webperf"
+  ],
+  "github": "https://github.com/GoogleChrome/lighthouse-ci",
+  "license": "Apache-2.0",
+  "stars": 7195,
+  "language": "JavaScript",
+  "pushed_at": "2026-12-17",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

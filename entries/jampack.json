@@ -1,0 +1,21 @@
+{
+  "name": "jampack",
+  "url": "https://github.com/divriots/jampack",
+  "description": "Optimizes static websites for best user experience and best Core Web Vitals scores.",
+  "category": "technical-seo-audits",
+  "tags": [
+    "blog",
+    "jamstack",
+    "node",
+    "static-site"
+  ],
+  "github": "https://github.com/divriots/jampack",
+  "license": "MIT",
+  "stars": 1693,
+  "language": "TypeScript",
+  "pushed_at": "2026-12-01",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

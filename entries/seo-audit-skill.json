@@ -1,0 +1,21 @@
+{
+  "name": "Seo Audit Skill",
+  "url": "https://github.com/seo-skills/seo-audit-skill",
+  "description": "A comprehensive SEO audit command-line tool with 332 audit rules across 20 categories. Analyze any website for SEO best practices, Core Web Vitals, security headers, structured data, accessibility, and more.",
+  "category": "technical-seo-audits",
+  "tags": [
+    "claude",
+    "claude-skills",
+    "seo",
+    "seo-audit"
+  ],
+  "github": "https://github.com/seo-skills/seo-audit-skill",
+  "license": "MIT",
+  "stars": 1268,
+  "language": "TypeScript",
+  "pushed_at": "2026-12-11",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

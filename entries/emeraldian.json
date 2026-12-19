@@ -1,0 +1,15 @@
+{
+  "name": "emeraldian",
+  "url": "https://github.com/iamrohithrnair/emeraldian",
+  "description": "A terminal UI for your Obsidian vault: live-preview notes, backlinks, images, a force-directed graph and an assistant",
+  "category": "backlinks-pr-directories",
+  "github": "https://github.com/iamrohithrnair/emeraldian",
+  "license": "GPL-3.0",
+  "stars": 600,
+  "language": "Rust",
+  "pushed_at": "2026-10-30",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

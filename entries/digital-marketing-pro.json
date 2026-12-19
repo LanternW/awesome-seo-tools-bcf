@@ -1,0 +1,21 @@
+{
+  "name": "Digital Marketing Pro",
+  "url": "https://github.com/indranilbanerjee/digital-marketing-pro",
+  "description": "An open-source AI based digital marketing operating system for strategy, SEO, AEO/GEO, paid media, content, CRM, and analytics - grounded in brand context, human approval, and verifiable outputs. Best for Brands,...",
+  "category": "geo-ai-search",
+  "tags": [
+    "aeo",
+    "agent-skills",
+    "ai-marketing",
+    "claude-code"
+  ],
+  "github": "https://github.com/indranilbanerjee/digital-marketing-pro",
+  "license": "AGPL-3.0",
+  "stars": 1038,
+  "language": "Python",
+  "pushed_at": "2026-12-02",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

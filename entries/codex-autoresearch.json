@@ -1,0 +1,21 @@
+{
+  "name": "Codex Autoresearch",
+  "url": "https://github.com/TheGreenCedar/codex-autoresearch",
+  "description": "A codex plugin for running optimization loops inside a codebase. It is useful when you have a measurable target and many possible changes to try: test runtime, build speed, bundle size, model loss, Lighthouse scores,...",
+  "category": "technical-seo-audits",
+  "tags": [
+    "agent-skills",
+    "autonomous-agents",
+    "autoresearch",
+    "code-optimization"
+  ],
+  "github": "https://github.com/TheGreenCedar/codex-autoresearch",
+  "license": "Apache-2.0",
+  "stars": 841,
+  "language": "TypeScript",
+  "pushed_at": "2026-12-12",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

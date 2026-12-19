@@ -1,0 +1,19 @@
+{
+  "name": "HEAD",
+  "url": "https://github.com/joshbuchea/HEAD",
+  "description": "A simple guide to HTML elements",
+  "category": "other",
+  "tags": [
+    "favicon",
+    "frontend-development",
+    "head",
+    "html"
+  ],
+  "github": "https://github.com/joshbuchea/HEAD",
+  "stars": 30267,
+  "pushed_at": "2026-11-24",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

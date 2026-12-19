@@ -1,0 +1,21 @@
+{
+  "name": "Next Forge",
+  "url": "https://github.com/vercel/next-forge",
+  "description": "Production-grade Turborepo template for Next.js apps.",
+  "category": "rank-tracking-analytics",
+  "tags": [
+    "betterstack",
+    "boilerplate",
+    "clerk",
+    "dark-mode"
+  ],
+  "github": "https://github.com/vercel/next-forge",
+  "license": "MIT",
+  "stars": 7817,
+  "language": "TypeScript",
+  "pushed_at": "2026-12-08",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

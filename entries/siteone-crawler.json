@@ -1,0 +1,21 @@
+{
+  "name": "Siteone Crawler",
+  "url": "https://github.com/janreges/siteone-crawler",
+  "description": "SiteOne Crawler is a cross-platform website crawler and analyzer for SEO, security, accessibility, and performance optimization—ideal for developers, DevOps, QA engineers, and consultants. Supports Windows, macOS,...",
+  "category": "technical-seo-audits",
+  "tags": [
+    "accessibility",
+    "analyzer",
+    "audit",
+    "cli"
+  ],
+  "github": "https://github.com/janreges/siteone-crawler",
+  "license": "MIT",
+  "stars": 1055,
+  "language": "Rust",
+  "pushed_at": "2026-09-27",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

@@ -1,0 +1,21 @@
+{
+  "name": "elmo",
+  "url": "https://github.com/elmohq/elmo",
+  "description": "Open-source Answer Engine Optimization (AEO) and Generative Engine Optimization (GEO) platform. Track how ChatGPT, Claude, Perplexity, Gemini, Copilot, Grok, and Google AI Overviews mention and cite your brand in AI...",
+  "category": "geo-ai-search",
+  "tags": [
+    "aeo",
+    "ai-engine-optimization",
+    "ai-search-visibility",
+    "ai-seo"
+  ],
+  "github": "https://github.com/elmohq/elmo",
+  "license": "MIT",
+  "stars": 918,
+  "language": "TypeScript",
+  "pushed_at": "2026-12-19",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

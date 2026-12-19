@@ -1,0 +1,21 @@
+{
+  "name": "Growth Lab",
+  "url": "https://github.com/tsingyuai/growth-lab",
+  "description": "An end-to-end growth tool that understands the product, fetch the data it needs, researches the market, executes campaigns, and reviews results to improve the next round of growth....",
+  "category": "open-source-seo",
+  "tags": [
+    "agentic-marketing",
+    "ai-agent",
+    "claude-code",
+    "codex"
+  ],
+  "github": "https://github.com/tsingyuai/growth-lab",
+  "license": "Apache-2.0",
+  "stars": 1916,
+  "language": "Python",
+  "pushed_at": "2026-11-13",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

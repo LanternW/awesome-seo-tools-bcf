@@ -1,0 +1,21 @@
+{
+  "name": "beyondseo",
+  "url": "https://github.com/beyondtahir/beyondseo",
+  "description": "Your AI SEO house. Audit your website, write useful content, compare competitors and plan backlinks inside your AI assistant. Free and open source.",
+  "category": "geo-ai-search",
+  "tags": [
+    "aeo",
+    "agent-skills",
+    "ai-agents",
+    "ai-seo"
+  ],
+  "github": "https://github.com/beyondtahir/beyondseo",
+  "license": "MIT",
+  "stars": 296,
+  "language": "Python",
+  "pushed_at": "2026-12-16",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

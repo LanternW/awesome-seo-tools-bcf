@@ -1,0 +1,21 @@
+{
+  "name": "Php Sitemap",
+  "url": "https://github.com/RumenDamyanov/php-sitemap",
+  "description": "Framework-agnostic PHP package for generating sitemaps in XML, TXT, HTML, and Google News formats.",
+  "category": "technical-seo-audits",
+  "tags": [
+    "laravel",
+    "php",
+    "sitemap-generator",
+    "sitemap-xml"
+  ],
+  "github": "https://github.com/RumenDamyanov/php-sitemap",
+  "license": "MIT",
+  "stars": 1341,
+  "language": "PHP",
+  "pushed_at": "2026-12-11",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

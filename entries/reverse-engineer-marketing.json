@@ -1,0 +1,21 @@
+{
+  "name": "Reverse Engineer Marketing",
+  "url": "https://github.com/dansugc/reverse-engineer-marketing",
+  "description": "Paste a link, get the whole marketing machine behind it: paid ads, organic social, SEO, Reddit, founders, funnel — evidence-cited. CLI, MCP server and a local web app that uses your Claude Code or Codex plan.",
+  "category": "open-source-seo",
+  "tags": [
+    "ad-library",
+    "ai-agents",
+    "claude-code",
+    "codex"
+  ],
+  "github": "https://github.com/dansugc/reverse-engineer-marketing",
+  "license": "MIT",
+  "stars": 1636,
+  "language": "HTML",
+  "pushed_at": "2026-12-14",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

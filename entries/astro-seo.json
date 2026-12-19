@@ -1,0 +1,19 @@
+{
+  "name": "Astro Seo",
+  "url": "https://github.com/jonasmerlin/astro-seo",
+  "description": "Makes it easy to add information that is relevant for SEO to your Astro app.",
+  "category": "open-source-seo",
+  "tags": [
+    "astro",
+    "seo"
+  ],
+  "github": "https://github.com/jonasmerlin/astro-seo",
+  "license": "MIT",
+  "stars": 1428,
+  "language": "Astro",
+  "pushed_at": "2026-08-28",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

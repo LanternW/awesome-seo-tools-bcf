@@ -1,0 +1,21 @@
+{
+  "name": "aimeos",
+  "url": "https://github.com/aimeos/aimeos",
+  "description": "Integrated online shop based on Laravel and the Aimeos e-commerce framework for ultra-fast online shops, scalable marketplaces, complex B2B applications and #gigacommerce",
+  "category": "technical-seo-audits",
+  "tags": [
+    "aimeos",
+    "b2b",
+    "cart",
+    "e-commerce"
+  ],
+  "github": "https://github.com/aimeos/aimeos",
+  "license": "MIT",
+  "stars": 5481,
+  "language": "JavaScript",
+  "pushed_at": "2026-12-17",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

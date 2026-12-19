@@ -1,0 +1,21 @@
+{
+  "name": "Elm Pages",
+  "url": "https://github.com/dillonkearns/elm-pages",
+  "description": "Hybrid Elm framework with full-stack and static routes.",
+  "category": "keyword-content-seo",
+  "tags": [
+    "blog",
+    "elm",
+    "elm-pages",
+    "jamstack"
+  ],
+  "github": "https://github.com/dillonkearns/elm-pages",
+  "license": "BSD-3-Clause",
+  "stars": 700,
+  "language": "Elm",
+  "pushed_at": "2026-11-23",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

@@ -1,0 +1,21 @@
+{
+  "name": "flashlight",
+  "url": "https://github.com/bamlab/flashlight",
+  "description": "️ Lighthouse for Mobile - audits your app and gives a performance score to your Android apps (native, React Native, Flutter..). Measure performance on CLI, E2E tests, CI...",
+  "category": "technical-seo-audits",
+  "tags": [
+    "android",
+    "apm",
+    "audit",
+    "e2e"
+  ],
+  "github": "https://github.com/bamlab/flashlight",
+  "license": "MIT",
+  "stars": 1621,
+  "language": "TypeScript",
+  "pushed_at": "2026-12-18",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

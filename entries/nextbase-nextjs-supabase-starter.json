@@ -1,0 +1,21 @@
+{
+  "name": "Nextbase Nextjs Supabase Starter",
+  "url": "https://github.com/imbhargav5/nextbase-nextjs-supabase-starter",
+  "description": "️ Free Boilerplate and Starter kit for Next.js 16+, Supabase, Tailwind CSS 4 and TypeScript. Next.js Supabase TypeScript ESLint Prettier Husky Lint-Staged Jest Testing Library ️ Playwright ️ VSCode ️ Vercel PostCSS...",
+  "category": "programmatic-seo",
+  "tags": [
+    "boilerplate",
+    "boilerplate-react",
+    "eslint",
+    "jamstack"
+  ],
+  "github": "https://github.com/imbhargav5/nextbase-nextjs-supabase-starter",
+  "license": "MIT",
+  "stars": 831,
+  "language": "TypeScript",
+  "pushed_at": "2026-10-02",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

@@ -1,0 +1,21 @@
+{
+  "name": "Laravel Sitemap",
+  "url": "https://github.com/spatie/laravel-sitemap",
+  "description": "Create and generate sitemaps with ease",
+  "category": "technical-seo-audits",
+  "tags": [
+    "google",
+    "laravel",
+    "php",
+    "seo"
+  ],
+  "github": "https://github.com/spatie/laravel-sitemap",
+  "license": "MIT",
+  "stars": 2618,
+  "language": "PHP",
+  "pushed_at": "2026-12-18",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

@@ -1,0 +1,21 @@
+{
+  "name": "Web Quality Skills",
+  "url": "https://github.com/addyosmani/web-quality-skills",
+  "description": "Agent Skills for optimizing web quality based on Lighthouse and Core Web Vitals.",
+  "category": "technical-seo-audits",
+  "tags": [
+    "accessibility",
+    "agent-skills",
+    "claude-skills",
+    "core-web-vitals"
+  ],
+  "github": "https://github.com/addyosmani/web-quality-skills",
+  "license": "MIT",
+  "stars": 3332,
+  "language": "Shell",
+  "pushed_at": "2026-08-24",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

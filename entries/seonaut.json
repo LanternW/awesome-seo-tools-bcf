@@ -1,0 +1,21 @@
+{
+  "name": "seonaut",
+  "url": "https://github.com/StJudeWasHere/seonaut",
+  "description": "Open source SEO audit tool.",
+  "category": "technical-seo-audits",
+  "tags": [
+    "crawler",
+    "crawling",
+    "docker",
+    "docker-compose"
+  ],
+  "github": "https://github.com/StJudeWasHere/seonaut",
+  "license": "MIT",
+  "stars": 891,
+  "language": "Go",
+  "pushed_at": "2026-10-08",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

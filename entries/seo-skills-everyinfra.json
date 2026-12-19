@@ -1,0 +1,21 @@
+{
+  "name": "Seo Skills",
+  "url": "https://github.com/everyinfra/seo-skills",
+  "description": "Free global SEO/GEO skill for Claude Code, Codex & 10 agent hosts — 18 market portals, 56 stdlib scripts, 672 golden tests, self-update intel loop, monitoring daemon, CI gates. Multilingual GEO, pSEO, CWV, penalty...",
+  "category": "geo-ai-search",
+  "tags": [
+    "agent-skills",
+    "ai-seo",
+    "answer-engine-optimizati",
+    "backlinks"
+  ],
+  "github": "https://github.com/everyinfra/seo-skills",
+  "license": "Apache-2.0",
+  "stars": 1792,
+  "language": "Python",
+  "pushed_at": "2026-12-19",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

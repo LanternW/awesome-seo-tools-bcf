@@ -1,0 +1,21 @@
+{
+  "name": "Next Seo",
+  "url": "https://github.com/garmeeh/next-seo",
+  "description": "Next SEO is a plug in that makes managing your SEO easier in Next.js projects.",
+  "category": "technical-seo-audits",
+  "tags": [
+    "hacktoberfest",
+    "hacktoberfest-accepted",
+    "json-ld",
+    "nextjs"
+  ],
+  "github": "https://github.com/garmeeh/next-seo",
+  "license": "MIT",
+  "stars": 8547,
+  "language": "TypeScript",
+  "pushed_at": "2026-07-29",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

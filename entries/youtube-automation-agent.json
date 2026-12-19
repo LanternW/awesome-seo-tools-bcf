@@ -1,0 +1,21 @@
+{
+  "name": "Youtube Automation Agent",
+  "url": "https://github.com/darkzOGx/youtube-automation-agent",
+  "description": "Open-source, self-hosted AI agent that runs a YouTube channel end to end: researches topics, writes scripts, generates narration, visuals and video, optimizes SEO, and publishes after your approval, then learns from...",
+  "category": "open-source-seo",
+  "tags": [
+    "ai-agents",
+    "automation",
+    "content-automation",
+    "content-creation"
+  ],
+  "github": "https://github.com/darkzOGx/youtube-automation-agent",
+  "license": "MIT",
+  "stars": 5707,
+  "language": "JavaScript",
+  "pushed_at": "2026-12-11",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

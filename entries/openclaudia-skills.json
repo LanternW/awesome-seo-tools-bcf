@@ -1,0 +1,21 @@
+{
+  "name": "Openclaudia Skills",
+  "url": "https://github.com/OpenClaudia/openclaudia-skills",
+  "description": "78 open-source marketing skills for Claude Code, Codex, and other AI coding agents. SEO, GEO, content, email, ads, analytics, and growth.",
+  "category": "geo-ai-search",
+  "tags": [
+    "agent-skills",
+    "ai-agents",
+    "ai-seo",
+    "claude-code"
+  ],
+  "github": "https://github.com/OpenClaudia/openclaudia-skills",
+  "license": "MIT",
+  "stars": 773,
+  "language": "JavaScript",
+  "pushed_at": "2026-12-01",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

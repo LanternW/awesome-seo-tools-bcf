@@ -1,0 +1,21 @@
+{
+  "name": "Apollo Universal Starter Kit",
+  "url": "https://github.com/sysgears/apollo-universal-starter-kit",
+  "description": "Apollo Universal Starter Kit is a SEO-friendly, fully-configured, modular starter application that helps developers to streamline web, server, and mobile development with cutting-edge technologies and ultimate code...",
+  "category": "other",
+  "tags": [
+    "angular",
+    "apollo",
+    "auth",
+    "docker"
+  ],
+  "github": "https://github.com/sysgears/apollo-universal-starter-kit",
+  "license": "MIT",
+  "stars": 1677,
+  "language": "JavaScript",
+  "pushed_at": "2026-12-06",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

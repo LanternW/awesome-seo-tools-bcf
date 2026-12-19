@@ -1,0 +1,20 @@
+{
+  "name": "gwern.net",
+  "url": "https://github.com/gwern/gwern.net",
+  "description": "Site infrastructure for gwern.net. Custom Hakyll website with unique link archiving, popup UX, transclusions/collapses, dark+reader mode, bidirectional backlinks, and typography (sidenotes, dropcaps, link icons,...",
+  "category": "backlinks-pr-directories",
+  "tags": [
+    "admonitions",
+    "archiving",
+    "disclosures",
+    "gwern"
+  ],
+  "github": "https://github.com/gwern/gwern.net",
+  "stars": 852,
+  "language": "Haskell",
+  "pushed_at": "2026-12-18",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

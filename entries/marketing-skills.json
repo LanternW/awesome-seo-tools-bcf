@@ -1,0 +1,21 @@
+{
+  "name": "Marketing Skills",
+  "url": "https://github.com/kostja94/marketing-skills",
+  "description": "Agent Skills for Marketing — SEO, Social, Influencer & More. 160+ open-source skills for SEO, content, 40+ page types, paid ads, channels, and strategies. Add project context; get tailored, production-ready output....",
+  "category": "other",
+  "tags": [
+    "agent-skills",
+    "cursor",
+    "growth-marketing",
+    "marketing"
+  ],
+  "github": "https://github.com/kostja94/marketing-skills",
+  "license": "MIT",
+  "stars": 1198,
+  "language": "Python",
+  "pushed_at": "2026-12-12",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

@@ -1,0 +1,21 @@
+{
+  "name": "Enterprise Commerce",
+  "url": "https://github.com/Blazity/enterprise-commerce",
+  "description": "Next.js enterprise-grade storefront for high-performance e-commerce with Shopify backend and Algolia middle layer with excellent browsing journey",
+  "category": "technical-seo-audits",
+  "tags": [
+    "ai",
+    "algolia",
+    "ecommerce",
+    "meilisearch"
+  ],
+  "github": "https://github.com/Blazity/enterprise-commerce",
+  "license": "MIT",
+  "stars": 709,
+  "language": "TypeScript",
+  "pushed_at": "2026-12-18",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

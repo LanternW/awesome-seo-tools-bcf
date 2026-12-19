@@ -1,0 +1,21 @@
+{
+  "name": "Seo Promt Master",
+  "url": "https://github.com/umutxyp/Seo-Promt-Master",
+  "description": "Open-source SEO & GEO audit: a zero-dependency CLI (npx), an agent skill for Claude Code, Cursor, Codex, Gemini & Copilot, 47 SEO prompts and a cited Google/Bing/AI-search knowledge base. Checks robots.txt, sitemaps,...",
+  "category": "geo-ai-search",
+  "tags": [
+    "ai-agents",
+    "ai-crawlers",
+    "ai-search",
+    "chatgpt"
+  ],
+  "github": "https://github.com/umutxyp/Seo-Promt-Master",
+  "license": "MIT",
+  "stars": 609,
+  "language": "JavaScript",
+  "pushed_at": "2026-12-16",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

@@ -1,0 +1,21 @@
+{
+  "name": "geolook",
+  "url": "https://github.com/aigclink/geolook",
+  "description": "Open-source end-to-end GEO implementation: status analysis, diagnosis, strategy, tickets, execution, verification",
+  "category": "geo-ai-search",
+  "tags": [
+    "aeo",
+    "ai-search",
+    "ai-visibility",
+    "answer-engine-optimizati"
+  ],
+  "github": "https://github.com/aigclink/geolook",
+  "license": "MIT",
+  "stars": 853,
+  "language": "Python",
+  "pushed_at": "2026-08-10",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

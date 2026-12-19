@@ -1,0 +1,21 @@
+{
+  "name": "Next Enterprise",
+  "url": "https://github.com/Blazity/next-enterprise",
+  "description": "An enterprise-grade Next.js boilerplate for high-performance, maintainable apps. Packed with features like Tailwind CSS, TypeScript, ESLint, Prettier, testing tools, and more to accelerate your development.",
+  "category": "geo-ai-search",
+  "tags": [
+    "boilerplate",
+    "chatgpt",
+    "cva",
+    "eslint"
+  ],
+  "github": "https://github.com/Blazity/next-enterprise",
+  "license": "MIT",
+  "stars": 7470,
+  "language": "TypeScript",
+  "pushed_at": "2026-12-16",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

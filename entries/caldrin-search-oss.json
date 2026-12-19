@@ -1,0 +1,21 @@
+{
+  "name": "Caldrin Search Oss",
+  "url": "https://github.com/ankurmans/caldrin-search-oss",
+  "description": "SEO and AI-visibility platform with an MCP server. Self-host on Cloudflare with your own provider keys.",
+  "category": "geo-ai-search",
+  "tags": [
+    "aeo",
+    "ai-visibility",
+    "cloudflare-workers",
+    "mcp"
+  ],
+  "github": "https://github.com/ankurmans/caldrin-search-oss",
+  "license": "AGPL-3.0",
+  "stars": 909,
+  "language": "TypeScript",
+  "pushed_at": "2026-12-03",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

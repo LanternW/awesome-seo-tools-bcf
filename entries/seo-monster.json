@@ -1,0 +1,21 @@
+{
+  "name": "Seo Monster",
+  "url": "https://github.com/avansaber/seo-monster",
+  "description": "SEOMonster: a local, user-credential-driven MCP server for SEO workflows over Google Search Console, GA4, PageSpeed Insights, and Cloudflare. Read-first, open source.",
+  "category": "technical-seo-audits",
+  "tags": [
+    "ai",
+    "anthropic",
+    "claude",
+    "cloudflare"
+  ],
+  "github": "https://github.com/avansaber/seo-monster",
+  "license": "MIT",
+  "stars": 484,
+  "language": "Python",
+  "pushed_at": "2026-11-18",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

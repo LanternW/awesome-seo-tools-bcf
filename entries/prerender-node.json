@@ -1,0 +1,14 @@
+{
+  "name": "Prerender Node",
+  "url": "https://github.com/prerender/prerender-node",
+  "description": "Express middleware for prerendering javascript-rendered pages on the fly for SEO",
+  "category": "open-source-seo",
+  "github": "https://github.com/prerender/prerender-node",
+  "stars": 924,
+  "language": "JavaScript",
+  "pushed_at": "2026-10-23",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

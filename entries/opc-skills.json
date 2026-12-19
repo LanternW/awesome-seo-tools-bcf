@@ -1,0 +1,21 @@
+{
+  "name": "Opc Skills",
+  "url": "https://github.com/ReScienceLab/opc-skills",
+  "description": "Agent Skills for Solopreneurs",
+  "category": "geo-ai-search",
+  "tags": [
+    "agent-skills",
+    "ai-tools",
+    "claude-code",
+    "geo"
+  ],
+  "github": "https://github.com/ReScienceLab/opc-skills",
+  "license": "Apache-2.0",
+  "stars": 1962,
+  "language": "Python",
+  "pushed_at": "2026-12-19",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

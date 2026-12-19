@@ -1,0 +1,21 @@
+{
+  "name": "Publii",
+  "url": "https://github.com/GetPublii/Publii",
+  "description": "The most intuitive Static Site CMS designed for SEO-optimized and privacy-focused websites.",
+  "category": "other",
+  "tags": [
+    "cms",
+    "electron",
+    "electronjs",
+    "fedora"
+  ],
+  "github": "https://github.com/GetPublii/Publii",
+  "license": "GPL-3.0",
+  "stars": 7438,
+  "language": "HTML",
+  "pushed_at": "2026-12-15",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

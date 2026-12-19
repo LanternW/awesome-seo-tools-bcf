@@ -1,0 +1,21 @@
+{
+  "name": "Schema Org",
+  "url": "https://github.com/spatie/schema-org",
+  "description": "A fluent builder Schema.org types and ld+json generator",
+  "category": "technical-seo-audits",
+  "tags": [
+    "google",
+    "php",
+    "schedule",
+    "schema"
+  ],
+  "github": "https://github.com/spatie/schema-org",
+  "license": "MIT",
+  "stars": 1514,
+  "language": "PHP",
+  "pushed_at": "2026-12-18",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

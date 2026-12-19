@@ -1,0 +1,21 @@
+{
+  "name": "Lighthouse Ci Action",
+  "url": "https://github.com/treosh/lighthouse-ci-action",
+  "description": "Audit URLs using Lighthouse and test performance with Lighthouse CI.",
+  "category": "technical-seo-audits",
+  "tags": [
+    "github-actions",
+    "lighthouse",
+    "lighthouse-ci",
+    "performance-budget"
+  ],
+  "github": "https://github.com/treosh/lighthouse-ci-action",
+  "license": "MIT",
+  "stars": 1291,
+  "language": "JavaScript",
+  "pushed_at": "2026-12-18",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

@@ -1,0 +1,21 @@
+{
+  "name": "vulpea",
+  "url": "https://github.com/d12frosted/vulpea",
+  "description": "Database layer for org-mode notes with async indexing, rich queries, backlink discovery, and external change detection. Scales to 100k+ notes.",
+  "category": "backlinks-pr-directories",
+  "tags": [
+    "emacs-lisp",
+    "note-taking",
+    "org-mode",
+    "org-roam"
+  ],
+  "github": "https://github.com/d12frosted/vulpea",
+  "license": "GPL-3.0",
+  "stars": 483,
+  "language": "Emacs Lisp",
+  "pushed_at": "2026-12-18",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

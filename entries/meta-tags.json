@@ -1,0 +1,21 @@
+{
+  "name": "Meta Tags",
+  "url": "https://github.com/kpumuk/meta-tags",
+  "description": "Search Engine Optimization (SEO) for Ruby on Rails applications.",
+  "category": "technical-seo-audits",
+  "tags": [
+    "meta-tags",
+    "opengraph",
+    "opengraph-tags",
+    "rails"
+  ],
+  "github": "https://github.com/kpumuk/meta-tags",
+  "license": "MIT",
+  "stars": 2804,
+  "language": "Ruby",
+  "pushed_at": "2026-12-16",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

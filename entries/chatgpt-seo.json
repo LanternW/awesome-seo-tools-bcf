@@ -1,0 +1,21 @@
+{
+  "name": "Chatgpt Seo",
+  "url": "https://github.com/AgriciDaniel/chatgpt-seo",
+  "description": "Turn a page, draft, or SEO export into a sourced fix plan inside ChatGPT.",
+  "category": "geo-ai-search",
+  "tags": [
+    "agent-skills",
+    "ai-search",
+    "chatgpt",
+    "chatgpt-plugin"
+  ],
+  "github": "https://github.com/AgriciDaniel/chatgpt-seo",
+  "license": "MIT",
+  "stars": 970,
+  "language": "Python",
+  "pushed_at": "2026-12-15",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

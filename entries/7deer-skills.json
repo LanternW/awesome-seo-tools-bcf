@@ -1,0 +1,21 @@
+{
+  "name": "7deer Skills",
+  "url": "https://github.com/kennyzir/7deer_skills",
+  "description": "Composable, auditable Agent Skills for building Roblox game sites—from opportunity and keyword research to content, SEO, updates, and backlinks.",
+  "category": "technical-seo-audits",
+  "tags": [
+    "agent-skills",
+    "ai-agents",
+    "backlinks",
+    "codex"
+  ],
+  "github": "https://github.com/kennyzir/7deer_skills",
+  "license": "MIT",
+  "stars": 348,
+  "language": "Python",
+  "pushed_at": "2026-09-29",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

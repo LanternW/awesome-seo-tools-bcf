@@ -1,0 +1,21 @@
+{
+  "name": "docmd",
+  "url": "https://github.com/docmd-io/docmd",
+  "description": "Documentation compiler for humans and AI agents. One Markdown source to website, search, AI context, and knowledge formats together.",
+  "category": "keyword-content-seo",
+  "tags": [
+    "ai-agents",
+    "ai-skills",
+    "api",
+    "context-api"
+  ],
+  "github": "https://github.com/docmd-io/docmd",
+  "license": "MIT",
+  "stars": 2594,
+  "language": "TypeScript",
+  "pushed_at": "2026-12-18",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

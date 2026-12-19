@@ -1,0 +1,15 @@
+{
+  "name": "Qiaomu Seo",
+  "url": "https://github.com/joeseesun/qiaomu-seo",
+  "description": "Audit, diagnose, research, plan, implement, experiment on, and verify website SEO across Google, Bing, and AI-search surfaces. Use for technical SEO,",
+  "category": "technical-seo-audits",
+  "github": "https://github.com/joeseesun/qiaomu-seo",
+  "license": "MIT",
+  "stars": 487,
+  "language": "Python",
+  "pushed_at": "2026-08-03",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

@@ -1,0 +1,21 @@
+{
+  "name": "Aimeos Typo3",
+  "url": "https://github.com/aimeos/aimeos-typo3",
+  "description": "TYPO3 e-commerce extension for ultra fast online shops, scalable marketplaces, complex B2B applications and #gigacommerce",
+  "category": "technical-seo-audits",
+  "tags": [
+    "aimeos",
+    "b2b",
+    "e-commerce",
+    "ecommerce"
+  ],
+  "github": "https://github.com/aimeos/aimeos-typo3",
+  "license": "GPL-3.0",
+  "stars": 1588,
+  "language": "PHP",
+  "pushed_at": "2026-12-11",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

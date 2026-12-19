@@ -1,0 +1,21 @@
+{
+  "name": "Gtm Engineer Skills",
+  "url": "https://github.com/onvoyage-ai/gtm-engineer-skills",
+  "description": "Claude Code skill for improving website AEO (AI Engine Optimization) and GEO (Generative Engine Optimization) scores — 16 foundational checks, 6 intelligence dimensions, framework-specific fixes",
+  "category": "geo-ai-search",
+  "tags": [
+    "aeo",
+    "ai-optimization",
+    "claude-code",
+    "geo"
+  ],
+  "github": "https://github.com/onvoyage-ai/gtm-engineer-skills",
+  "license": "MIT",
+  "stars": 1385,
+  "language": "HTML",
+  "pushed_at": "2026-10-11",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Llms Txt Hub",
+  "url": "https://github.com/thedaviddias/llms-txt-hub",
+  "description": "The largest directory for AI-ready documentation and tools implementing the proposed llms.txt standard",
+  "category": "geo-ai-search",
+  "tags": [
+    "cursor",
+    "cursor-ai",
+    "directory",
+    "llms"
+  ],
+  "github": "https://github.com/thedaviddias/llms-txt-hub",
+  "stars": 938,
+  "language": "TypeScript",
+  "pushed_at": "2026-12-19",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

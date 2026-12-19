@@ -1,0 +1,21 @@
+{
+  "name": "Claude Youtube",
+  "url": "https://github.com/AgriciDaniel/claude-youtube",
+  "description": "Claude Code skill for YouTube creators — channel audits, video SEO, retention scripts, thumbnails, content strategy, Shorts optimization, analytics, monetization, and more.",
+  "category": "technical-seo-audits",
+  "tags": [
+    "ai",
+    "ai-content",
+    "claude-code",
+    "claude-code-skill"
+  ],
+  "github": "https://github.com/AgriciDaniel/claude-youtube",
+  "license": "MIT",
+  "stars": 1082,
+  "language": "Python",
+  "pushed_at": "2026-12-15",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

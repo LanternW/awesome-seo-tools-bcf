@@ -1,0 +1,21 @@
+{
+  "name": "advertools",
+  "url": "https://github.com/eliasdabbas/advertools",
+  "description": "advertools - online marketing productivity and analysis tools",
+  "category": "keyword-content-seo",
+  "tags": [
+    "advertising",
+    "adwords",
+    "digital-marketing",
+    "google-ads"
+  ],
+  "github": "https://github.com/eliasdabbas/advertools",
+  "license": "MIT",
+  "stars": 1512,
+  "language": "Python",
+  "pushed_at": "2026-06-30",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

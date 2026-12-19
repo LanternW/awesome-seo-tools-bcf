@@ -1,0 +1,21 @@
+{
+  "name": "Agentic SEO Skill",
+  "url": "https://github.com/Bhanunamikaze/Agentic-SEO-Skill",
+  "description": "An LLM-first SEO analysis skill for Antigravity, Codex, Claude with 16 specialized sub-skills, 10 specialist agents, and 88 optional utility scripts used as evidence collectors.",
+  "category": "open-source-seo",
+  "tags": [
+    "ai-skill",
+    "ai-skills",
+    "antigravity-ai",
+    "antigravity-skills"
+  ],
+  "github": "https://github.com/Bhanunamikaze/Agentic-SEO-Skill",
+  "license": "MIT",
+  "stars": 1164,
+  "language": "Python",
+  "pushed_at": "2026-10-14",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

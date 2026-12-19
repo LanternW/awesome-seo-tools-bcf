@@ -1,0 +1,21 @@
+{
+  "name": "Search Console Mcp",
+  "url": "https://github.com/saurabhsharma2u/search-console-mcp",
+  "description": "Search & analytics data as infrastructure — MCP server for Google Search Console, Bing Webmaster Tools, Google Adsense and GA4, designed for AI agents and automation.",
+  "category": "rank-tracking-analytics",
+  "tags": [
+    "adsense",
+    "bing-webmaster",
+    "ga4",
+    "googleanalytics"
+  ],
+  "github": "https://github.com/saurabhsharma2u/search-console-mcp",
+  "license": "MIT",
+  "stars": 345,
+  "language": "TypeScript",
+  "pushed_at": "2026-12-11",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

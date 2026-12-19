@@ -1,0 +1,21 @@
+{
+  "name": "vuesion",
+  "url": "https://github.com/vuesion/vuesion",
+  "description": "The original open-source Vuesion 5: a Nuxt 3 boilerplate with design system, Storybook, Figma UI kit, authentication and testing. MIT licensed, no longer maintained. Active development continues as the commercial...",
+  "category": "other",
+  "tags": [
+    "authentication",
+    "boilerplate",
+    "cypress",
+    "design-system"
+  ],
+  "github": "https://github.com/vuesion/vuesion",
+  "license": "MIT",
+  "stars": 2869,
+  "language": "Vue",
+  "pushed_at": "2026-10-23",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

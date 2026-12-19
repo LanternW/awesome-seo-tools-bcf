@@ -1,0 +1,21 @@
+{
+  "name": "crawlseo",
+  "url": "https://github.com/crawlseo/crawlseo",
+  "description": "Open-source, self-hosted SEO dashboard. Search Console and Bing, site crawler and audit, Core Web Vitals, alerts and a read-only MCP server for Claude. Multiple sites, MIT.",
+  "category": "geo-ai-search",
+  "tags": [
+    "backlinks",
+    "bing-webmaster-tools",
+    "core-web-vitals",
+    "geo"
+  ],
+  "github": "https://github.com/crawlseo/crawlseo",
+  "license": "MIT",
+  "stars": 746,
+  "language": "TypeScript",
+  "pushed_at": "2026-12-17",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

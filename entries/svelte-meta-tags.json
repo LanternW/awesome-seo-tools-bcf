@@ -1,0 +1,21 @@
+{
+  "name": "Svelte Meta Tags",
+  "url": "https://github.com/oekazuma/svelte-meta-tags",
+  "description": "Svelte Meta Tags provides components designed to help you manage SEO for Svelte projects.",
+  "category": "technical-seo-audits",
+  "tags": [
+    "metadata",
+    "metatags",
+    "seo",
+    "svelte"
+  ],
+  "github": "https://github.com/oekazuma/svelte-meta-tags",
+  "license": "MIT",
+  "stars": 683,
+  "language": "TypeScript",
+  "pushed_at": "2026-12-19",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

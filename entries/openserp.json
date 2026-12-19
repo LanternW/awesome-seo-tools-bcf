@@ -1,0 +1,21 @@
+{
+  "name": "openserp",
+  "url": "https://github.com/karust/openserp",
+  "description": "Self-hosted web search for AI agents and SEO. Google, Bing, Yandex, Baidu, DuckDuckGo & Ecosia, rendered in a real browser: ranked results and clean page Markdown. API, CLI, MCP",
+  "category": "rank-tracking-analytics",
+  "tags": [
+    "ai-agents",
+    "baidu",
+    "bing",
+    "duckduckgo"
+  ],
+  "github": "https://github.com/karust/openserp",
+  "license": "MIT",
+  "stars": 1687,
+  "language": "Go",
+  "pushed_at": "2026-11-25",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

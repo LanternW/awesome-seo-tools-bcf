@@ -1,0 +1,20 @@
+{
+  "name": "Python Seo Analyzer",
+  "url": "https://github.com/sethblack/python-seo-analyzer",
+  "description": "An SEO tool that analyzes the structure of a site, crawls the site, count words in the body of the site and warns of any technical SEO issues.",
+  "category": "rank-tracking-analytics",
+  "tags": [
+    "analyzer",
+    "python",
+    "python-3",
+    "python-seo-analyzer"
+  ],
+  "github": "https://github.com/sethblack/python-seo-analyzer",
+  "stars": 1503,
+  "language": "Python",
+  "pushed_at": "2026-11-21",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

@@ -1,0 +1,21 @@
+{
+  "name": "rankme.fast",
+  "url": "https://github.com/SelmiAbderrahim/rankme.fast",
+  "description": "The self-hosted SEO platform.",
+  "category": "technical-seo-audits",
+  "tags": [
+    "screaming-frog",
+    "screaming-frog-release-s",
+    "screaming-frog-seo-spide",
+    "semrush"
+  ],
+  "github": "https://github.com/SelmiAbderrahim/rankme.fast",
+  "license": "AGPL-3.0",
+  "stars": 1105,
+  "language": "TypeScript",
+  "pushed_at": "2026-10-28",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

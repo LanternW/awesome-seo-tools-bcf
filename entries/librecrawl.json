@@ -1,0 +1,21 @@
+{
+  "name": "LibreCrawl",
+  "url": "https://github.com/PhialsBasement/LibreCrawl",
+  "description": "Free desktop SEO crawler - open source alternative to Screaming Frog and similar tools. Crawl websites, analyze links, extract SEO data, and export results without subscription fees. Fully customizable and extensible!",
+  "category": "technical-seo-audits",
+  "tags": [
+    "desktop-app",
+    "flask",
+    "free",
+    "open-source"
+  ],
+  "github": "https://github.com/PhialsBasement/LibreCrawl",
+  "license": "MIT",
+  "stars": 1181,
+  "language": "Python",
+  "pushed_at": "2026-12-05",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

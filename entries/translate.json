@@ -1,0 +1,15 @@
+{
+  "name": "translate",
+  "url": "https://github.com/xnx3/translate",
+  "description": "AI i18n, Two lines of js realize automatic html translation. No need to change the page, no language configuration file, no API key, SEO friendly!",
+  "category": "other",
+  "github": "https://github.com/xnx3/translate",
+  "license": "MIT",
+  "stars": 3145,
+  "language": "JavaScript",
+  "pushed_at": "2026-12-14",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

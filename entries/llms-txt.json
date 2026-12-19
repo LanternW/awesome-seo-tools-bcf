@@ -1,0 +1,15 @@
+{
+  "name": "Llms Txt",
+  "url": "https://github.com/AnswerDotAI/llms-txt",
+  "description": "The /llms.txt file, helping language models use your website",
+  "category": "geo-ai-search",
+  "github": "https://github.com/AnswerDotAI/llms-txt",
+  "license": "Apache-2.0",
+  "stars": 2745,
+  "language": "Jupyter Notebook",
+  "pushed_at": "2026-12-19",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

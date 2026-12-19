@@ -1,0 +1,21 @@
+{
+  "name": "bisibility",
+  "url": "https://github.com/CorgiCorner/bisibility",
+  "description": "Open-source SEO platform. Track Google rankings. Research keywords. Inspect backlinks.",
+  "category": "keyword-content-seo",
+  "tags": [
+    "ai-tracking",
+    "google-serp",
+    "keyword-tracker",
+    "open-source-seo"
+  ],
+  "github": "https://github.com/CorgiCorner/bisibility",
+  "license": "AGPL-3.0",
+  "stars": 607,
+  "language": "TypeScript",
+  "pushed_at": "2026-12-19",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

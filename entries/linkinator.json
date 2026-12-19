@@ -1,0 +1,21 @@
+{
+  "name": "linkinator",
+  "url": "https://github.com/JustinBeckwith/linkinator",
+  "description": "Broken link checker that crawls websites and validates links. Find broken links, dead links, and invalid URLs in websites, documentation, and local files. Perfect for SEO audits and CI/CD.",
+  "category": "technical-seo-audits",
+  "tags": [
+    "404",
+    "broken-link-checker",
+    "broken-links",
+    "ci-cd"
+  ],
+  "github": "https://github.com/JustinBeckwith/linkinator",
+  "license": "MIT",
+  "stars": 1298,
+  "language": "TypeScript",
+  "pushed_at": "2026-12-19",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}
