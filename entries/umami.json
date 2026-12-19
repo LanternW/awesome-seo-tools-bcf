@@ -1,0 +1,17 @@
+{
+  "name": "Umami",
+  "url": "https://github.com/umami-software/umami",
+  "description": "Simple, fast, privacy-focused open-source web analytics platform serving as a lightweight Google Analytics alternative.",
+  "category": "rank-tracking-analytics",
+  "tags": [
+    "analytics",
+    "privacy",
+    "self-hosted"
+  ],
+  "github": "https://github.com/umami-software/umami",
+  "license": "MIT",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": true,
+  "agent": "seed",
+  "added_at": "2026-12-19"
+}

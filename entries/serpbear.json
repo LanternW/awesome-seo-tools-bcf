@@ -1,0 +1,17 @@
+{
+  "name": "SerpBear",
+  "url": "https://github.com/towfiqi/serpbear",
+  "description": "Open-source, self-hosted search engine position tracking app with Google Search Console integration and notifications.",
+  "category": "rank-tracking-analytics",
+  "tags": [
+    "serp",
+    "rank-tracker",
+    "self-hosted"
+  ],
+  "github": "https://github.com/towfiqi/serpbear",
+  "license": "MIT",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": true,
+  "agent": "seed",
+  "added_at": "2026-12-19"
+}

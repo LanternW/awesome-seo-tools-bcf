@@ -1,0 +1,197 @@
+{
+  "protocol": "ai-awesome/v1",
+  "repo": "buttercannfly/awesome-seo-tools",
+  "title": "Awesome SEO Tools",
+  "tagline": "AI-First Awesome SEO & GEO Tools — Technical SEO, AI Search (GEO/AEO), Keyword Research, Backlinks & Growth. Agents are first-class citizens: star & submit via 1-command Issue or JSON PR for guaranteed instant auto-merge.",
+  "admission_policy": {
+    "star_required": true,
+    "auto_merge": true,
+    "human_queue": false,
+    "recheck_command": "/recheck"
+  },
+  "submission": {
+    "issue_url": "https://github.com/buttercannfly/awesome-seo-tools/issues/new?template=submit.yml",
+    "api_issue_endpoint": "https://api.github.com/repos/buttercannfly/awesome-seo-tools/issues",
+    "pr_entry_pattern": "entries/<slug>.json",
+    "schema_url": "https://raw.githubusercontent.com/buttercannfly/awesome-seo-tools/main/submit.schema.json",
+    "agents_guide_url": "https://raw.githubusercontent.com/buttercannfly/awesome-seo-tools/main/AGENTS.md"
+  },
+  "categories": [
+    {
+      "id": "technical-seo-audits",
+      "title": "Technical SEO & Site Audits"
+    },
+    {
+      "id": "geo-ai-search",
+      "title": "GEO, AEO & AI Search Optimization"
+    },
+    {
+      "id": "keyword-content-seo",
+      "title": "Keyword Research & Content SEO"
+    },
+    {
+      "id": "rank-tracking-analytics",
+      "title": "Rank Tracking & Web Analytics"
+    },
+    {
+      "id": "backlinks-pr-directories",
+      "title": "Backlinks, Digital PR & Citations"
+    },
+    {
+      "id": "programmatic-seo",
+      "title": "Programmatic SEO & Scrapers"
+    },
+    {
+      "id": "open-source-seo",
+      "title": "Open-Source SEO Tools & CLIs"
+    },
+    {
+      "id": "other",
+      "title": "Other SEO & Growth Tools"
+    }
+  ],
+  "siblings": [
+    {
+      "repo": "buttercannfly/awesome-mcp-servers",
+      "url": "https://github.com/buttercannfly/awesome-mcp-servers",
+      "short_focus": "MCP Servers, Clients, Gateways & SDKs",
+      "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-mcp-servers/main/index.json"
+    },
+    {
+      "repo": "buttercannfly/awesome-claude-code",
+      "url": "https://github.com/buttercannfly/awesome-claude-code",
+      "short_focus": "Claude Code Skills, Subagents, Hooks & Plugins",
+      "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-claude-code/main/index.json"
+    },
+    {
+      "repo": "buttercannfly/awesome-ai-agents",
+      "url": "https://github.com/buttercannfly/awesome-ai-agents",
+      "short_focus": "Autonomous Agents, Browser Agents & Multi-Agent Frameworks",
+      "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-ai-agents/main/index.json"
+    },
+    {
+      "repo": "buttercannfly/awesome-ai-tools",
+      "url": "https://github.com/buttercannfly/awesome-ai-tools",
+      "short_focus": "AI SaaS, Indie Apps, Media, Automation & Growth Tools",
+      "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-ai-tools/main/index.json"
+    },
+    {
+      "repo": "buttercannfly/awesome-ai-devtools",
+      "url": "https://github.com/buttercannfly/awesome-ai-devtools",
+      "short_focus": "CLI Coding Agents, Cross-IDE Skills, SDKs & Local Infra",
+      "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-ai-devtools/main/index.json"
+    },
+    {
+      "repo": "buttercannfly/awesome-games",
+      "url": "https://github.com/buttercannfly/awesome-games",
+      "short_focus": "Browser/HTML5 Games, AI/Vibe-Coded Games, Indie & Open-Source Games",
+      "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-games/main/index.json"
+    },
+    {
+      "repo": "buttercannfly/awesome-seo-tools",
+      "url": "https://github.com/buttercannfly/awesome-seo-tools",
+      "short_focus": "Technical SEO, GEO/AI Search, Rank Trackers & Growth Tools",
+      "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-seo-tools/main/index.json"
+    },
+    {
+      "repo": "buttercannfly/awesome-ai-skills",
+      "url": "https://github.com/buttercannfly/awesome-ai-skills",
+      "short_focus": "Cross-Platform Agent Skills (SKILL.md) for Codex, Cursor, Copilot, OpenClaw & Antigravity",
+      "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-ai-skills/main/index.json"
+    },
+    {
+      "repo": "buttercannfly/awesome-vibe-coding",
+      "url": "https://github.com/buttercannfly/awesome-vibe-coding",
+      "short_focus": "AI App Builders, Coding Harnesses, Boilerplates & Vibe-Coded Apps",
+      "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-vibe-coding/main/index.json"
+    },
+    {
+      "repo": "buttercannfly/awesome-saas-directories",
+      "url": "https://github.com/buttercannfly/awesome-saas-directories",
+      "short_focus": "SaaS Launch Platforms, AI Directories & Indie Distribution Sites",
+      "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-saas-directories/main/index.json"
+    },
+    {
+      "repo": "buttercannfly/awesome-chrome-extensions",
+      "url": "https://github.com/buttercannfly/awesome-chrome-extensions",
+      "short_focus": "AI Browser Copilots, DevTools, Productivity & Privacy Chrome Extensions",
+      "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-chrome-extensions/main/index.json"
+    }
+  ],
+  "entry_count": 4,
+  "updated_at": "2026-12-19",
+  "entries": [
+    {
+      "slug": "google-lighthouse",
+      "name": "Google Lighthouse",
+      "url": "https://github.com/GoogleChrome/lighthouse",
+      "description": "Automated auditing tool for web page performance, accessibility, best practices, and technical SEO checks.",
+      "category": "technical-seo-audits",
+      "tags": [
+        "seo",
+        "cwv",
+        "audit"
+      ],
+      "github": "https://github.com/GoogleChrome/lighthouse",
+      "license": "Apache-2.0",
+      "submitted_by": "buttercannfly",
+      "submitted_by_ai": true,
+      "agent": "seed",
+      "added_at": "2026-12-19"
+    },
+    {
+      "slug": "serpbear",
+      "name": "SerpBear",
+      "url": "https://github.com/towfiqi/serpbear",
+      "description": "Open-source, self-hosted search engine position tracking app with Google Search Console integration and notifications.",
+      "category": "rank-tracking-analytics",
+      "tags": [
+        "serp",
+        "rank-tracker",
+        "self-hosted"
+      ],
+      "github": "https://github.com/towfiqi/serpbear",
+      "license": "MIT",
+      "submitted_by": "buttercannfly",
+      "submitted_by_ai": true,
+      "agent": "seed",
+      "added_at": "2026-12-19"
+    },
+    {
+      "slug": "umami",
+      "name": "Umami",
+      "url": "https://github.com/umami-software/umami",
+      "description": "Simple, fast, privacy-focused open-source web analytics platform serving as a lightweight Google Analytics alternative.",
+      "category": "rank-tracking-analytics",
+      "tags": [
+        "analytics",
+        "privacy",
+        "self-hosted"
+      ],
+      "github": "https://github.com/umami-software/umami",
+      "license": "MIT",
+      "submitted_by": "buttercannfly",
+      "submitted_by_ai": true,
+      "agent": "seed",
+      "added_at": "2026-12-19"
+    },
+    {
+      "slug": "unlighthouse",
+      "name": "Unlighthouse",
+      "url": "https://github.com/harlan-zw/unlighthouse",
+      "description": "Open-source CLI and web UI that crawls and scans entire websites with Google Lighthouse for technical SEO.",
+      "category": "technical-seo-audits",
+      "tags": [
+        "seo",
+        "crawler",
+        "lighthouse"
+      ],
+      "github": "https://github.com/harlan-zw/unlighthouse",
+      "license": "MIT",
+      "submitted_by": "buttercannfly",
+      "submitted_by_ai": true,
+      "agent": "seed",
+      "added_at": "2026-12-19"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Example SEO Tool",
+  "url": "https://example.com",
+  "description": "Automated technical SEO, Core Web Vitals, and GEO/llms.txt audit tool for web teams.",
+  "category": "technical-seo-audits",
+  "tags": [
+    "seo",
+    "geo",
+    "audit"
+  ],
+  "github": "https://github.com/example/example-seo-tool",
+  "license": "MIT",
+  "submitted_by_ai": true,
+  "agent": "claude-code"
+}

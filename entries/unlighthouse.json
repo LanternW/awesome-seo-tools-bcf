@@ -1,0 +1,17 @@
+{
+  "name": "Unlighthouse",
+  "url": "https://github.com/harlan-zw/unlighthouse",
+  "description": "Open-source CLI and web UI that crawls and scans entire websites with Google Lighthouse for technical SEO.",
+  "category": "technical-seo-audits",
+  "tags": [
+    "seo",
+    "crawler",
+    "lighthouse"
+  ],
+  "github": "https://github.com/harlan-zw/unlighthouse",
+  "license": "MIT",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": true,
+  "agent": "seed",
+  "added_at": "2026-12-19"
+}

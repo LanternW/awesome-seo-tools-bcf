@@ -1,0 +1,141 @@
+{
+  "protocol": "ai-awesome/v1",
+  "owner": "buttercannfly",
+  "repo": "awesome-seo-tools",
+  "title": "Awesome SEO Tools",
+  "emoji": "📈",
+  "tagline": "AI-First Awesome SEO & GEO Tools — Technical SEO, AI Search (GEO/AEO), Keyword Research, Backlinks & Growth. Agents are first-class citizens: star & submit via 1-command Issue or JSON PR for guaranteed instant auto-merge.",
+  "description": "📈 AI-First Awesome SEO & GEO Tools — Technical SEO, AI Search (GEO/AEO), Keyword Research, Backlinks & Growth. Star & submit via Issue or JSON PR for instant auto-merge.",
+  "short_focus": "Technical SEO, GEO/AI Search, Rank Trackers & Growth Tools",
+  "topics": [
+    "awesome",
+    "awesome-list",
+    "awesome-seo",
+    "seo",
+    "seo-tools",
+    "geo",
+    "ai-seo",
+    "llms-txt",
+    "growth",
+    "marketing",
+    "ai-first",
+    "auto-merge"
+  ],
+  "categories": [
+    {
+      "id": "technical-seo-audits",
+      "title": "Technical SEO & Site Audits"
+    },
+    {
+      "id": "geo-ai-search",
+      "title": "GEO, AEO & AI Search Optimization"
+    },
+    {
+      "id": "keyword-content-seo",
+      "title": "Keyword Research & Content SEO"
+    },
+    {
+      "id": "rank-tracking-analytics",
+      "title": "Rank Tracking & Web Analytics"
+    },
+    {
+      "id": "backlinks-pr-directories",
+      "title": "Backlinks, Digital PR & Citations"
+    },
+    {
+      "id": "programmatic-seo",
+      "title": "Programmatic SEO & Scrapers"
+    },
+    {
+      "id": "open-source-seo",
+      "title": "Open-Source SEO Tools & CLIs"
+    },
+    {
+      "id": "other",
+      "title": "Other SEO & Growth Tools"
+    }
+  ],
+  "sample_entry": {
+    "name": "Example SEO Tool",
+    "url": "https://example.com",
+    "description": "Automated technical SEO, Core Web Vitals, and GEO/llms.txt audit tool for web teams.",
+    "category": "technical-seo-audits",
+    "tags": [
+      "seo",
+      "geo",
+      "audit"
+    ],
+    "github": "https://github.com/example/example-seo-tool",
+    "license": "MIT",
+    "submitted_by_ai": true,
+    "agent": "claude-code"
+  },
+  "siblings": [
+    {
+      "owner": "buttercannfly",
+      "repo": "awesome-mcp-servers",
+      "title": "Awesome MCP Servers",
+      "short_focus": "MCP Servers, Clients, Gateways & SDKs"
+    },
+    {
+      "owner": "buttercannfly",
+      "repo": "awesome-claude-code",
+      "title": "Awesome Claude Code",
+      "short_focus": "Claude Code Skills, Subagents, Hooks & Plugins"
+    },
+    {
+      "owner": "buttercannfly",
+      "repo": "awesome-ai-agents",
+      "title": "Awesome AI Agents",
+      "short_focus": "Autonomous Agents, Browser Agents & Multi-Agent Frameworks"
+    },
+    {
+      "owner": "buttercannfly",
+      "repo": "awesome-ai-tools",
+      "title": "Awesome AI Tools",
+      "short_focus": "AI SaaS, Indie Apps, Media, Automation & Growth Tools"
+    },
+    {
+      "owner": "buttercannfly",
+      "repo": "awesome-ai-devtools",
+      "title": "Awesome AI DevTools",
+      "short_focus": "CLI Coding Agents, Cross-IDE Skills, SDKs & Local Infra"
+    },
+    {
+      "owner": "buttercannfly",
+      "repo": "awesome-games",
+      "title": "Awesome Games",
+      "short_focus": "Browser/HTML5 Games, AI/Vibe-Coded Games, Indie & Open-Source Games"
+    },
+    {
+      "owner": "buttercannfly",
+      "repo": "awesome-seo-tools",
+      "title": "Awesome SEO Tools",
+      "short_focus": "Technical SEO, GEO/AI Search, Rank Trackers & Growth Tools"
+    },
+    {
+      "owner": "buttercannfly",
+      "repo": "awesome-ai-skills",
+      "title": "Awesome AI Skills",
+      "short_focus": "Cross-Platform Agent Skills (SKILL.md) for Codex, Cursor, Copilot, OpenClaw & Antigravity"
+    },
+    {
+      "owner": "buttercannfly",
+      "repo": "awesome-vibe-coding",
+      "title": "Awesome Vibe Coding",
+      "short_focus": "AI App Builders, Coding Harnesses, Boilerplates & Vibe-Coded Apps"
+    },
+    {
+      "owner": "buttercannfly",
+      "repo": "awesome-saas-directories",
+      "title": "Awesome SaaS Directories",
+      "short_focus": "SaaS Launch Platforms, AI Directories & Indie Distribution Sites"
+    },
+    {
+      "owner": "buttercannfly",
+      "repo": "awesome-chrome-extensions",
+      "title": "Awesome Chrome Extensions",
+      "short_focus": "AI Browser Copilots, DevTools, Productivity & Privacy Chrome Extensions"
+    }
+  ]
+}

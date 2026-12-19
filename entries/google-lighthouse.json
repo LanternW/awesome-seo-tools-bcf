@@ -1,0 +1,17 @@
+{
+  "name": "Google Lighthouse",
+  "url": "https://github.com/GoogleChrome/lighthouse",
+  "description": "Automated auditing tool for web page performance, accessibility, best practices, and technical SEO checks.",
+  "category": "technical-seo-audits",
+  "tags": [
+    "seo",
+    "cwv",
+    "audit"
+  ],
+  "github": "https://github.com/GoogleChrome/lighthouse",
+  "license": "Apache-2.0",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": true,
+  "agent": "seed",
+  "added_at": "2026-12-19"
+}
