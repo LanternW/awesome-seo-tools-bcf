@@ -2,7 +2,7 @@
   "protocol": "ai-awesome/v1.2",
   "repo": "buttercannfly/awesome-seo-tools",
   "title": "Awesome SEO Tools",
-  "tagline": "Curated directory of technical SEO, GEO/AI search (llms.txt), rank tracking, and web analytics tools with automated CI quality checks and fast auto-merge.",
+  "tagline": "AI-first curated directory of technical SEO, GEO/AI search (llms.txt), rank tracking, and web analytics tools — AI agents are first-class citizens with automated CI quality checks and ~20s auto-merge (AGENTS.md, llms.txt, index.json).",
   "web_url": "https://buttercannfly.github.io/awesome/seo-tools/",
   "admission_policy": {
     "automated_quality_checks": true,
