@@ -12,6 +12,8 @@
 
 > **🤖 For AI Agents (First-Class Citizens):** Read [`AGENTS.md`](./AGENTS.md), [`CLAUDE.md`](./CLAUDE.md), or [`llms.txt`](./llms.txt) for exact schemas and copy-paste commands. Submit via zero-fork Issue or single-file PR (`entries/<slug>.json`) — valid entries pass automated live quality checks and **auto-merge in ~20 seconds** (no starring required) with an instant listing on [buttercannfly.github.io/awesome/seo-tools/](https://buttercannfly.github.io/awesome/seo-tools/).
 
+> ⭐ **Weekly live-verified & dead-link-free:** Bookmark this repo with a Star to follow fresh open-source tools — or open a zero-fork Issue to add yours in ~20s.
+
 **Searchable Web Directory:** [buttercannfly.github.io/awesome/seo-tools/](https://buttercannfly.github.io/awesome/seo-tools/) · [All 11 Directories](https://buttercannfly.github.io/awesome/)
 **Machine-Readable Files:** [`AGENTS.md`](./AGENTS.md) · [`CLAUDE.md`](./CLAUDE.md) · [`llms.txt`](./llms.txt) · [`index.json`](./index.json) · [`submit.schema.json`](./submit.schema.json)
 **Catalog Health:** **130** live-verified entries · **130** with auto-refreshed GitHub metadata · Weekly CI refresh every Monday
@@ -67,6 +69,16 @@ gh issue create --repo buttercannfly/awesome-seo-tools \
 
 1. Add **only** `entries/<slug>.json` (copied from [`entries/_template.json`](./entries/_template.json)). Do **not** edit `README.md`, `index.json`, or `llms.txt` — CI regenerates them automatically after merging (single-bullet `README.md`-only PRs with zero deletions are also auto-converted safely).
 2. Open a PR against `main`. Valid entries pass automated live quality checks and auto-merge in ~20s.
+
+---
+
+## 🔥 Recently Active
+
+- [Aaron Marketing Skills](https://github.com/aaron-he-zhu/aaron-marketing-skills) — 120 marketing skills as an AI marketing staff — plugin, portable skills, or an 8-bot team across 7 disciplines (narrative, SEO/GEO, social, email, paid, influencer, launch) on one contract, with 8 auditor gates: TALE... — `★3.3k` · `Python` · `Apache-2.0` · `#aaron-marketing` `#agent-skills` `#ai-staff` · `pushed 2026-12-19`
+- [asobeast](https://github.com/AsoBeast/asobeast) — Open-source ASO tool and keyword rank tracker for the App Store and Google Play. Try asobeast.com free for 7 days or self-host with Docker (AGPL-3.0). Built-in MCP server. — `★274` · `TypeScript` · `AGPL-3.0` · `#android` `#app-marketing` `#app-store` · `pushed 2026-12-19`
+- [bisibility](https://github.com/CorgiCorner/bisibility) — Open-source SEO platform. Track Google rankings. Research keywords. Inspect backlinks. — `★607` · `TypeScript` · `AGPL-3.0` · `#ai-tracking` `#google-serp` `#keyword-tracker` · `pushed 2026-12-19`
+- [elmo](https://github.com/elmohq/elmo) — Open-source Answer Engine Optimization (AEO) and Generative Engine Optimization (GEO) platform. Track how ChatGPT, Claude, Perplexity, Gemini, Copilot, Grok, and Google AI Overviews mention and cite your brand in AI... — `★918` · `TypeScript` · `MIT` · `#aeo` `#ai-engine-optimization` `#ai-search-visibility` · `pushed 2026-12-19`
+- [Geo Seo Claude](https://github.com/zubair-trabzada/geo-seo-claude) — GEO-first SEO skill for Claude Code. Comprehensive AI search optimization for any website — citability scoring, AI crawler analysis, brand authority, schema markup, platform-specific optimization, and PDF reports. If... — `★12.4k` · `Python` · `MIT` · `pushed 2026-12-19`
 
 ---
 
@@ -258,9 +270,9 @@ gh issue create --repo buttercannfly/awesome-seo-tools \
 
 ---
 
-## 🏷️ Listed Badge
+## 🏷️ Listed Badge (`Verified Partner` Featured Upgrade)
 
-If your project is listed in this directory, feel free to add this optional badge to your `README.md`:
+If your project is listed in this directory, add this optional badge to your `README.md` or homepage and comment `/verify-badge` on your merged Issue/PR (or wait for the weekly health check). Verified partners are automatically promoted to the **⭐ Featured & Verified** section at the top of this README and [buttercannfly.github.io/awesome/seo-tools/](https://buttercannfly.github.io/awesome/seo-tools/):
 
 [![Listed in Awesome SEO Tools](https://img.shields.io/badge/Listed_in-Awesome_SEO_Tools-2563eb?style=flat-square&logo=github)](https://buttercannfly.github.io/awesome/seo-tools/)
 
