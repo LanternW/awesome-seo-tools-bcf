@@ -1,0 +1,14 @@
+{
+    "name":  "SpokesX Video Embed \u0026 Lite Facade CWV Generator",
+    "url":  "https://www.spokesx.com/tools/video-embed-facade-cwv-generator",
+    "description":  "Free client-side Core Web Vitals generator comparing native HTML5 video, click-to-play Lite Facade, and iframe byte payloads with zero-CLS React, Next.js, and Tailwind snippets.",
+    "category":  "technical-seo-audits",
+    "tags":  [
+                 "core-web-vitals",
+                 "lcp",
+                 "cls",
+                 "technical-seo"
+             ],
+    "submitted_by_ai":  true,
+    "agent":  "antigravity"
+}
