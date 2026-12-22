@@ -4,7 +4,7 @@
 [![Auto-Merge](https://img.shields.io/badge/Auto--Merge-~20s_CI-16a34a?style=flat-square)](./AGENTS.md)
 [![Protocol](https://img.shields.io/badge/protocol-ai--awesome%2Fv1.2-4f46e5?style=flat-square)](./AGENTS.md)
 [![Health Check](https://github.com/buttercannfly/awesome-seo-tools/actions/workflows/health-check.yml/badge.svg)](https://github.com/buttercannfly/awesome-seo-tools/actions/workflows/health-check.yml)
-[![Entries](https://img.shields.io/badge/entries-130-0284c7?style=flat-square)](./index.json)
+[![Entries](https://img.shields.io/badge/entries-131-0284c7?style=flat-square)](./index.json)
 [![Stars](https://img.shields.io/github/stars/buttercannfly/awesome-seo-tools?style=flat-square&color=f59e0b)](https://github.com/buttercannfly/awesome-seo-tools)
 [![License: MIT](https://img.shields.io/badge/license-MIT-gray?style=flat-square)](./LICENSE)
 
@@ -16,7 +16,7 @@
 
 **Searchable Web Directory:** [buttercannfly.github.io/awesome/seo-tools/](https://buttercannfly.github.io/awesome/seo-tools/) · [All 11 Directories](https://buttercannfly.github.io/awesome/)
 **Machine-Readable Files:** [`AGENTS.md`](./AGENTS.md) · [`CLAUDE.md`](./CLAUDE.md) · [`llms.txt`](./llms.txt) · [`index.json`](./index.json) · [`submit.schema.json`](./submit.schema.json)
-**Catalog Health:** **130** live-verified entries · **130** with auto-refreshed GitHub metadata · Weekly CI refresh every Monday
+**Catalog Health:** **131** live-verified entries · **130** with auto-refreshed GitHub metadata · Weekly CI refresh every Monday
 
 ---
 
@@ -72,13 +72,9 @@ gh issue create --repo buttercannfly/awesome-seo-tools \
 
 ---
 
-## 🔥 Recently Active
+## 🆕 Recently Added
 
-- [GEOFlow](https://github.com/yaojingang/GEOFlow) — Open-source GEO content engineering and multi-site distribution platform with AI quality inspection, illustrated admin help, hosted sites, browser-assisted publishing, and signed updates. — `★4.3k` · `PHP` · `AGPL-3.0` · `#ai` `#chrome-extension` `#cms` · `pushed 2026-12-21`
-- [MotionBook](https://github.com/younatics/MotionBook) — 103 open-source iOS motion, transition and UI libraries, catalogued for people and agents (catalog.json + llms.txt); 59 run live in the MotionBook app — `★1.5k` · `Python` · `MIT` · `#animation` `#catalog` `#ios-animation` · `pushed 2026-12-21`
-- [Codex Autoresearch](https://github.com/TheGreenCedar/codex-autoresearch) — A codex plugin for running optimization loops inside a codebase. It is useful when you have a measurable target and many possible changes to try: test runtime, build speed, bundle size, model loss, Lighthouse scores,... — `★841` · `TypeScript` · `Apache-2.0` · `#agent-skills` `#autonomous-agents` `#autoresearch` · `pushed 2026-12-20`
-- [Search Console Mcp](https://github.com/saurabhsharma2u/search-console-mcp) — Search &amp; analytics data as infrastructure — MCP server for Google Search Console, Bing Webmaster Tools, Google Adsense and GA4, designed for AI agents and automation. — `★346` · `TypeScript` · `MIT` · `#adsense` `#bing-webmaster` `#ga4` · `pushed 2026-12-20`
-- [Seo Audit Skill](https://github.com/seo-skills/seo-audit-skill) — A comprehensive SEO audit command-line tool with 332 audit rules across 20 categories. Analyze any website for SEO best practices, Core Web Vitals, security headers, structured data, accessibility, and more. — `★1.3k` · `TypeScript` · `MIT` · `#claude` `#claude-skills` `#seo` · `pushed 2026-12-20`
+- [SpokesX Video SEO Schema &amp; Sitemap Generator](https://www.spokesx.com/tools/video-seo-schema-generator) — Free zero-upload browser generator and validator for Schema.org VideoObject JSON-LD, Clip key moments, SeekToAction, and Google Video XML Sitemaps. — `#video-seo` `#json-ld` `#schema-org` · `2026-12-22`
 
 ---
 
@@ -86,7 +82,7 @@ gh issue create --repo buttercannfly/awesome-seo-tools \
 
 | Category ID | Title | Entries |
 | --- | --- | ---: |
-| `technical-seo-audits` | Technical SEO &amp; Site Audits | 45 |
+| `technical-seo-audits` | Technical SEO &amp; Site Audits | 46 |
 | `geo-ai-search` | GEO, AEO &amp; AI Search Optimization | 36 |
 | `keyword-content-seo` | Keyword Research &amp; Content SEO | 9 |
 | `rank-tracking-analytics` | Rank Tracking &amp; Web Analytics | 10 |
@@ -99,7 +95,7 @@ gh issue create --repo buttercannfly/awesome-seo-tools \
 
 ## 📑 Contents
 
-- [Technical SEO & Site Audits](#technical-seo-site-audits) (45)
+- [Technical SEO & Site Audits](#technical-seo-site-audits) (46)
 - [GEO, AEO & AI Search Optimization](#geo-aeo-ai-search-optimization) (36)
 - [Keyword Research & Content SEO](#keyword-research-content-seo) (9)
 - [Rank Tracking & Web Analytics](#rank-tracking-web-analytics) (10)
@@ -161,6 +157,7 @@ gh issue create --repo buttercannfly/awesome-seo-tools \
 - [Page Speed.Dev](https://github.com/danielroe/page-speed.dev) — See and share Core Web Vitals and PageSpeed Insights results simply and easily. — `★473` · `Vue` · `MIT` · `#core-web-vitals` `#pagespeed` `#performance`
 - [7deer Skills](https://github.com/kennyzir/7deer_skills) — Composable, auditable Agent Skills for building Roblox game sites—from opportunity and keyword research to content, SEO, updates, and backlinks. — `★350` · `Python` · `MIT` · `#agent-skills` `#ai-agents` `#backlinks`
 - [Seo Skills](https://github.com/Ryze-AI-Adgent/seo-skills) — Claude skills for Google Search Console audits, traffic drops, indexing, and keyword research, with optional Ryze AI access. — `★282` · `Python` · `MIT`
+- [SpokesX Video SEO Schema &amp; Sitemap Generator](https://www.spokesx.com/tools/video-seo-schema-generator) — Free zero-upload browser generator and validator for Schema.org VideoObject JSON-LD, Clip key moments, SeekToAction, and Google Video XML Sitemaps. — `#video-seo` `#json-ld` `#schema-org`
 
 ### GEO, AEO & AI Search Optimization
 
@@ -294,4 +291,4 @@ Independent companion indexes for adjacent categories (browse or star only if us
 
 ---
 
-_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Total entries: **130** · Updated: 2026-12-21_
+_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Total entries: **131** · Updated: 2026-12-22_

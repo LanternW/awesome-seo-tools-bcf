@@ -79,8 +79,8 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-chrome-extensions/main/index.json"
     }
   ],
-  "entry_count": 130,
-  "updated_at": "2026-12-21",
+  "entry_count": 131,
+  "updated_at": "2026-12-22",
   "entries": [
     {
       "slug": "marketingskills",
@@ -2813,6 +2813,25 @@
       "submitted_by_ai": false,
       "agent": "curated-seed",
       "added_at": "2026-12-19"
+    },
+    {
+      "slug": "spokesx-video-seo-schema-generator",
+      "name": "SpokesX Video SEO Schema & Sitemap Generator",
+      "url": "https://www.spokesx.com/tools/video-seo-schema-generator",
+      "description": "Free zero-upload browser generator and validator for Schema.org VideoObject JSON-LD, Clip key moments, SeekToAction, and Google Video XML Sitemaps.",
+      "category": "technical-seo-audits",
+      "tags": [
+        "video-seo",
+        "json-ld",
+        "schema-org",
+        "xml-sitemap",
+        "geo"
+      ],
+      "affiliation": true,
+      "submitted_by": "LanternW",
+      "submitted_by_ai": true,
+      "agent": "antigravity",
+      "added_at": "2026-12-22"
     }
   ]
 }
