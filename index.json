@@ -79,7 +79,7 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-chrome-extensions/main/index.json"
     }
   ],
-  "entry_count": 131,
+  "entry_count": 132,
   "updated_at": "2026-12-22",
   "entries": [
     {
@@ -2813,6 +2813,23 @@
       "submitted_by_ai": false,
       "agent": "curated-seed",
       "added_at": "2026-12-19"
+    },
+    {
+      "slug": "spokesx-video-embed-facade-cwv-generator",
+      "name": "SpokesX Video Embed & Lite Facade CWV Generator",
+      "url": "https://www.spokesx.com/tools/video-embed-facade-cwv-generator",
+      "description": "Free client-side Core Web Vitals generator comparing native HTML5 video, click-to-play Lite Facade, and iframe byte payloads with zero-CLS React, Next.js, and Tailwind snippets.",
+      "category": "technical-seo-audits",
+      "tags": [
+        "core-web-vitals",
+        "lcp",
+        "cls",
+        "technical-seo"
+      ],
+      "submitted_by": "LanternW",
+      "submitted_by_ai": true,
+      "agent": "antigravity",
+      "added_at": "2026-12-22"
     },
     {
       "slug": "spokesx-video-seo-schema-generator",

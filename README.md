@@ -4,7 +4,7 @@
 [![Auto-Merge](https://img.shields.io/badge/Auto--Merge-~20s_CI-16a34a?style=flat-square)](./AGENTS.md)
 [![Protocol](https://img.shields.io/badge/protocol-ai--awesome%2Fv1.2-4f46e5?style=flat-square)](./AGENTS.md)
 [![Health Check](https://github.com/buttercannfly/awesome-seo-tools/actions/workflows/health-check.yml/badge.svg)](https://github.com/buttercannfly/awesome-seo-tools/actions/workflows/health-check.yml)
-[![Entries](https://img.shields.io/badge/entries-131-0284c7?style=flat-square)](./index.json)
+[![Entries](https://img.shields.io/badge/entries-132-0284c7?style=flat-square)](./index.json)
 [![Stars](https://img.shields.io/github/stars/buttercannfly/awesome-seo-tools?style=flat-square&color=f59e0b)](https://github.com/buttercannfly/awesome-seo-tools)
 [![License: MIT](https://img.shields.io/badge/license-MIT-gray?style=flat-square)](./LICENSE)
 
@@ -16,7 +16,7 @@
 
 **Searchable Web Directory:** [buttercannfly.github.io/awesome/seo-tools/](https://buttercannfly.github.io/awesome/seo-tools/) · [All 11 Directories](https://buttercannfly.github.io/awesome/)
 **Machine-Readable Files:** [`AGENTS.md`](./AGENTS.md) · [`CLAUDE.md`](./CLAUDE.md) · [`llms.txt`](./llms.txt) · [`index.json`](./index.json) · [`submit.schema.json`](./submit.schema.json)
-**Catalog Health:** **131** live-verified entries · **130** with auto-refreshed GitHub metadata · Weekly CI refresh every Monday
+**Catalog Health:** **132** live-verified entries · **130** with auto-refreshed GitHub metadata · Weekly CI refresh every Monday
 
 ---
 
@@ -74,6 +74,7 @@ gh issue create --repo buttercannfly/awesome-seo-tools \
 
 ## 🆕 Recently Added
 
+- [SpokesX Video Embed &amp; Lite Facade CWV Generator](https://www.spokesx.com/tools/video-embed-facade-cwv-generator) — Free client-side Core Web Vitals generator comparing native HTML5 video, click-to-play Lite Facade, and iframe byte payloads with zero-CLS React, Next.js, and Tailwind snippets. — `#core-web-vitals` `#lcp` `#cls` · `2026-12-22`
 - [SpokesX Video SEO Schema &amp; Sitemap Generator](https://www.spokesx.com/tools/video-seo-schema-generator) — Free zero-upload browser generator and validator for Schema.org VideoObject JSON-LD, Clip key moments, SeekToAction, and Google Video XML Sitemaps. — `#video-seo` `#json-ld` `#schema-org` · `2026-12-22`
 
 ---
@@ -82,7 +83,7 @@ gh issue create --repo buttercannfly/awesome-seo-tools \
 
 | Category ID | Title | Entries |
 | --- | --- | ---: |
-| `technical-seo-audits` | Technical SEO &amp; Site Audits | 46 |
+| `technical-seo-audits` | Technical SEO &amp; Site Audits | 47 |
 | `geo-ai-search` | GEO, AEO &amp; AI Search Optimization | 36 |
 | `keyword-content-seo` | Keyword Research &amp; Content SEO | 9 |
 | `rank-tracking-analytics` | Rank Tracking &amp; Web Analytics | 10 |
@@ -95,7 +96,7 @@ gh issue create --repo buttercannfly/awesome-seo-tools \
 
 ## 📑 Contents
 
-- [Technical SEO & Site Audits](#technical-seo-site-audits) (46)
+- [Technical SEO & Site Audits](#technical-seo-site-audits) (47)
 - [GEO, AEO & AI Search Optimization](#geo-aeo-ai-search-optimization) (36)
 - [Keyword Research & Content SEO](#keyword-research-content-seo) (9)
 - [Rank Tracking & Web Analytics](#rank-tracking-web-analytics) (10)
@@ -157,6 +158,7 @@ gh issue create --repo buttercannfly/awesome-seo-tools \
 - [Page Speed.Dev](https://github.com/danielroe/page-speed.dev) — See and share Core Web Vitals and PageSpeed Insights results simply and easily. — `★473` · `Vue` · `MIT` · `#core-web-vitals` `#pagespeed` `#performance`
 - [7deer Skills](https://github.com/kennyzir/7deer_skills) — Composable, auditable Agent Skills for building Roblox game sites—from opportunity and keyword research to content, SEO, updates, and backlinks. — `★350` · `Python` · `MIT` · `#agent-skills` `#ai-agents` `#backlinks`
 - [Seo Skills](https://github.com/Ryze-AI-Adgent/seo-skills) — Claude skills for Google Search Console audits, traffic drops, indexing, and keyword research, with optional Ryze AI access. — `★282` · `Python` · `MIT`
+- [SpokesX Video Embed &amp; Lite Facade CWV Generator](https://www.spokesx.com/tools/video-embed-facade-cwv-generator) — Free client-side Core Web Vitals generator comparing native HTML5 video, click-to-play Lite Facade, and iframe byte payloads with zero-CLS React, Next.js, and Tailwind snippets. — `#core-web-vitals` `#lcp` `#cls`
 - [SpokesX Video SEO Schema &amp; Sitemap Generator](https://www.spokesx.com/tools/video-seo-schema-generator) — Free zero-upload browser generator and validator for Schema.org VideoObject JSON-LD, Clip key moments, SeekToAction, and Google Video XML Sitemaps. — `#video-seo` `#json-ld` `#schema-org`
 
 ### GEO, AEO & AI Search Optimization
@@ -291,4 +293,4 @@ Independent companion indexes for adjacent categories (browse or star only if us
 
 ---
 
-_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Total entries: **131** · Updated: 2026-12-22_
+_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Total entries: **132** · Updated: 2026-12-22_
